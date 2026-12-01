@@ -1,0 +1,1390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Best-Seller</title>
+  <link rel="stylesheet" href="amazonstyle2.css">
+   <link rel="icon" href="assets/images/logo.png" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <header>
+    <!-- =================Nav-bar================= -->
+    <div class="navbar">
+      <div class="navlogo border">
+        <div class="logo"></div>
+      </div>
+      <div class="nav-address border">
+        <p class="add-first">Deliver to</p>
+        <div class="add-icon">
+          <i class="fa-solid fa-location-dot  icon"></i>
+          <p class="add-second"><strong>Pakistan</strong></p>
+        </div>
+      </div>
+      <div class="search nav-search">
+        <select class="search-select">
+          <option value="All">All</option>
+          <option value="Fitness">Fitness</option>
+          <option value="Accessories">Accessories</option>
+          <option value="Phones">Phones</option>
+        </select>
+        <input id="searchInput" type="search" placeholder="Search Amazon">
+        <button type="submit">⌕</button>
+        </form>
+      </div>
+      <div class="flag border-flag">
+        <span class="flag-icon "></span>
+        <span class="first-icon">EN</span>
+        <span class="arrow-a"><i class="fa-solid fa-caret-down"></i></span>
+      </div>
+      <div class="nav-sign border-1">
+        <a href="http://127.0.0.1:5500/amazonsign.html"
+          target="_blank">
+          <p><span>Hello sign in</span></p>
+          <p class="nav-second">Account and Lists</p>
+        </a>
+      </div>
+      <div class="nav-return border-1">
+        <a href="https://www.amazon.com/gp/css/order-history?ref_=nav_orders_first" target="_blank">
+          <p><span>Return</span></p>
+          <p class="nav-second">& Order</p>
+        </a>
+      </div>
+      <div class="five-icon border-cart" onclick="showCart()">
+        <i class="fa-solid fa-cart-shopping"></i>=
+        <span id="cartCount">
+          <p class="cart">0</p>
+        </span>
+        <p class="cart">Cart</p>
+      </div>
+  </header>
+  <!-- =================panel-bar================= -->
+  <div class="panel-bar ">
+    <a class="panel-border" href="javascript: void(0)"> <i class="fa-solid fa-bars-staggered"></i>ALL</a>
+    <a class="panel-border"
+      href="https://www.amazon.com/Amazon-Video/b/?ie=UTF8&node=2858778011&ref_=nav_cs_prime_video">Prime Video</a>
+    <a class="panel-border" href="https://www.amazon.com/coupons?ref_=nav_cs_coupons">Coupon</a>
+    <a class="panel-border"
+      href="https://www.amazon.com/gp/help/customer/display.html?nodeId=508510&ref_=nav_cs_customerservice">Customer
+      Service</a>
+    <a class="panel-border" href="https://www.amazon.com/gp/goldbox?ref_=nav_cs_gb">Today's Deal</a>
+    <a class="panel-border"
+      href="https://www.amazon.com/gp/browse.html?node=16115931011&ref_=nav_cs_registry">Registry</a>
+    <a class="panel-border" href="https://www.amazon.com/gift-cards/b/?ie=UTF8&node=2238192011&ref_=nav_cs_gc">Gift
+      card</a>
+    <a class="panel-border"
+      href="https://www.amazon.com/b/?_encoding=UTF8&ld=AZUSSOA-sell&node=12766669011&ref_=nav_cs_sell">Sell</a>
+  </div>
+  <!-- ================= rating customer================= -->
+  <div class="result-count" id="resultCount">
+    <strong>1–6 of over 8,000 results for "Best sellers in electronics"</strong>
+    <div class="sort-row">
+      <select id="sort" onchange="sortProducts()">
+        <option value="default">Sort by: Featured</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+        <option value="name">Newest Arrival</option>
+        <option value="name">Best Seller</option>
+      </select>
+    </div>
+  </div>
+
+
+
+
+  <main class="page">
+
+    <aside class="sidebar">
+      <h3>Popular Shopping Ideas</h3>
+      <label> Laptop Computer</label>
+      <label> Monitor</label>
+      <label> Printer</label>
+      <label> Charging Adapter</label>
+
+      <hr style="border:0;border-top:1px solid #ddd;margin:14px 0">
+
+      <h3>Customer Reviews</h3>
+      <label><span class="stars">★★★★☆</span> &amp; Up</label>
+
+      <h3>Condition</h3>
+      <label><input type="checkbox" name="condition" value="New" onchange="applyFilters()"> New</label>
+      <label><input type="checkbox" name="condition" value="Renewed" onchange="applyFilters()"> Renewed</label>
+      <label><input type="checkbox" name="condition" value="Used" onchange="applyFilters()"> Used</label>
+
+      <h3>Deals &amp; Discounts</h3>
+      <label><input type="checkbox" onchange="notify('Discount filter demo selected.')"> All Discounts</label>
+      <label><input type="checkbox" onchange="notify('Coupon filter demo selected.')"> Coupons</label>
+      <label><input type="checkbox" onchange="notify('Today’s Deals selected.')"> Today's Deals</label>
+
+      <h3>Seller</h3>
+      <label><input type="checkbox" name="seller" value="Amazon" onchange="applyFilters()"> Amazon.com</label>
+      <label><input type="checkbox" name="seller" value="Other" onchange="applyFilters()"> Other Sellers</label>
+
+      <h3>Brands</h3>
+      <label><input type="checkbox" name="brand" value="Samsung" onchange="applyFilters()"> Samsung</label>
+      <label><input type="checkbox" name="brand" value="Apple" onchange="applyFilters()"> Apple</label>
+      <label><input type="checkbox" name="brand" value="Sony" onchange="applyFilters()"> Sony</label>
+      <label><input type="checkbox" name="brand" value="Garmin" onchange="applyFilters()"> Garmin</label>
+
+
+      <h3>Department</h3>
+      <label><input type="radio" name="department" value="All" checked onchange="filterCategory('All')"> All
+        Departments</label>
+      <label><input type="radio" name="department" value="Fitness" onchange="filterCategory('Fitness')"> Fitness
+        Trackers</label>
+      <label><input type="radio" name="department" value="Accessories" onchange="filterCategory('Accessories')">
+        Computer Accessories</label>
+      <label><input type="radio" name="department" value="Phones" onchange="filterCategory('Phones')"> Cell
+        Phones</label>
+
+      <h3>Price</h3>
+      <label><input type="radio" name="price" value="all" checked onchange="applyFilters()"> All prices</label>
+      <label><input type="radio" name="price" value="low" onchange="applyFilters()"> Under Rs. 10,000</label>
+      <label><input type="radio" name="price" value="mid" onchange="applyFilters()"> Rs. 10,000–100,000</label>
+      <label><input type="radio" name="price" value="high" onchange="applyFilters()"> Above Rs. 100,000</label>
+
+      <button class="clear" onclick="resetPage()">Clear filters</button>
+    </aside>
+
+    <section>
+      <div class="results-heading">
+        <h2>Results</h2>
+        <p>Check each product page for other buying options.</p>
+      </div>
+
+
+      <article class="product" data-name="Samsung Galaxy S26 Ultra 256GB" data-brand="Samsung" data-price="318395"
+        data-rating="4.6" data-category="Phones" data-seller="Other">
+        <img src="assets/images/phone 1.webp" alt="Samsung Galaxy smartphone">
+        <div>
+          <p class="sponsored">Sponsored</p>
+          <h3>Samsung Galaxy S26 Ultra, Unlocked Android Smartphone, 256GB, Black</h3>
+          <p class="description">
+            Privacy Display, Galaxy AI, AI Camera, Super Fast Charging,
+            Durable Battery, US 1 Year Warranty
+          </p>
+          <p class="options">Options :3 sizes</p>
+          <article>
+            <div class="rating" tabindex="0">
+              <span class="rate">4.6</span>
+              <span class="stars-rating">★★★★★</span>
+              <span class="arrow-a"><i class="fa-solid fa-caret-down"></i></span>
+              <span class="review-count">(2.1K)</span>
+              <div class="rating-box" id="ratingBox">
+                <div class="rating-popup">
+                  <div class="rating-title"><span class="stars ">★★★★☆</span>4.6 out of 5</div>
+                  <p style="font-size:12px">2,100 global ratings</p>
+                  <div class="rating-row">
+                    <span class="rating-label">5 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:74%"></div>
+                    </div>
+                    <span class="percent">74%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">4 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:6%;animation-delay:.1s"></div>
+                    </div>
+                    <span class="percent">6%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">3 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:5%;animation-delay:.2s"></div>
+                    </div>
+                    <span class="percent">5%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">2 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:3%;animation-delay:.3s"></div>
+                    </div>
+                    <span class="percent">3%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">1 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:12%;"></div>
+                    </div>
+                    <span class="percent">12%</span>
+                  </div>
+                  <div class="customer-review"> See Customer-Review<i class="fa-solid fa-angle-right"></i></div>
+          </article>
+          <span class="bought">2K+ bought in past month</span><br>
+          <span class="symbol">PKR</span>
+          <span class="price">318,952<small>.23</small></span><br>
+          <span class="old-price">List: <del>PKR 387,552.23</del></span><br>
+          <span class="delivery">PKR 12,202.<small>45</small> delivery <b><Strong>Fri, Oct 23</Strong></b><br>
+            <small>Ships to Pakistan</small></span><br>
+          <span class="stock">In Stock</span><br>
+          <span class="energy">
+            <img src="assets/images/flower.jfif " height="19px" width="18px" alt="">
+            <span class="energy">Energy Efficiency <i class="fa-solid fa-angle-right"></i></span><br>
+            <button class="add-btn">Add to cart</button>
+            <p class="buying"> <span class="old-price">More Buying Choices</span><br>PKR 295,297.<small
+                class="price-small">58</small> <span class="energy"> ( 3+ used & new offers)</span></p>
+
+            <div class="colors">
+              <button class="color selected" style="background:#252833" aria-label="Black"></button>
+              <button class="color selected" style="background:#303b6b" aria-label="Blue"></button>
+              <button class="color selected" style="background:#45465c" aria-label="Gray"></button>
+              <button class="color selected" style="background:#222" aria-label="Dark"></button>
+              <button class="color selected" style="background:#c9cbd2" aria-label="Silver"></button>
+              <button class="color selected" style="background:#e0ded8" aria-label="White"></button>
+              <span class="options">+1</span>
+            </div>
+            <p class="message"></p>
+        </div>
+      </article>
+      <article class="product" data-name="Samsung Galaxy S26 Ultra 256GB" data-brand="Samsung" data-price="318395"
+        data-rating="4.6" data-category="Phones" data-seller="Other">
+        <img src="assets/images/phone 1.webp" alt="Samsung Galaxy smartphone">
+        <div>
+          <p class="sponsored">Sponsored</p>
+          <h3>Samsung Galaxy S26 Ultra, Unlocked Android Smartphone, 512GB, Black</h3>
+          <p class="description">
+            Privacy Display, Galaxy AI, AI Camera, Super Fast Charging 3.0, Durable Battery, 2026, US 1 Year Warranty
+          </p>
+          <p class="options">Options :3 sizes</p>
+          <article>
+            <div class="rating" tabindex="0">
+              <span class="rate">4.6</span>
+              <span class="stars-rating">★★★★★</span>
+              <span class="arrow-a"><i class="fa-solid fa-caret-down"></i></span>
+              <span class="review-count">(2.1K)</span>
+              <div class="rating-box" id="ratingBox">
+                <div class="rating-popup">
+                  <div class="rating-title"><span class="stars ">★★★★☆</span>4.6 out of 5</div>
+                  <p style="font-size:12px">2,100 global ratings</p>
+                  <div class="rating-row">
+                    <span class="rating-label">5 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:74%"></div>
+                    </div>
+                    <span class="percent">74%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">4 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:6%;animation-delay:.1s"></div>
+                    </div>
+                    <span class="percent">6%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">3 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:5%;animation-delay:.2s"></div>
+                    </div>
+                    <span class="percent">5%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">2 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:3%;animation-delay:.3s"></div>
+                    </div>
+                    <span class="percent">3%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">1 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:12%;"></div>
+                    </div>
+                    <span class="percent">12%</span>
+                  </div>
+                  <div class="customer-review"> See Customer-Review<i class="fa-solid fa-angle-right"></i></div>
+          </article>
+          <span class="bought">2K+ bought in past month</span><br>
+          <span class="symbol">PKR</span>
+          <span class="price">387,433.<small>.23</small></span><br>
+          <span class="old-price">List: <del>PKR 442,781.23</del></span><br>
+          <span class="delivery">PKR 12,198.<small>45</small> delivery <b><Strong>Tue, Oct 27</Strong></b><br>
+            <small>Ships to Pakistan</small></span><br>
+          <span class="stock">Temporarily out of stock.</span><br>
+          <span class="energy">
+            <img src="assets/images/flower.jfif " height="19px" width="18px" alt="">
+            <span class="energy">Energy Efficiency <i class="fa-solid fa-angle-right"></i></span><br>
+            <button class="add-btn">Add to cart</button>
+            <p class="buying"> <span class="old-price">More Buying Choices</span><br>PKR 295,297.<small
+                class="price-small">58</small> <span class="energy-user"> ( 3+ used & new offers)</span></p>
+
+            <div class="colors">
+              <button class="color selected" style="background:#252833" aria-label="Black"></button>
+              <button class="color selected" style="background:#303b6b" aria-label="Blue"></button>
+              <button class="color selected" style="background:#45465c" aria-label="Gray"></button>
+              <button class="color selected" style="background:#222" aria-label="Dark"></button>
+              <button class="color selected" style="background:#c9cbd2" aria-label="Silver"></button>
+              <button class="color selected" style="background:#e0ded8" aria-label="White"></button>
+              <span class="options">+1</span>
+            </div>
+            <p class="message"></p>
+        </div>
+      </article>
+      <article class="product" data-name="Samsung Galaxy S26 Ultra 256GB" data-brand="Samsung" data-price="318395"
+        data-rating="4.6" data-category="Phones" data-seller="Other">
+        <img src="assets/images/phone3.webp" alt="XIAOMI 17 Ultra Ai 5G">
+        <div>
+          <p class="sponsored">Sponsored</p>
+          <h3>XIAOMI 17 Ultra Ai 5G (Compatible with Tmobile Mint Tello & Global) (512GB + 16GB) NFC Global ROM Unlocked 200MP Triple Pro Leica Cam eSIM 6.9" 144Mhz Model 25128PNA1C Liberado (Starlit Green)</h3>
+          <p class="options">Options :3 sizes</p>
+          <article>
+            <div class="rating" tabindex="0">
+              <span class="rate">4.3</span>
+              <span class="stars-rating">★★★☆☆</span>
+              <span class="arrow-a"><i class="fa-solid fa-caret-down"></i></span>
+              <span class="review-count">(1K)</span>
+              <div class="rating-box" id="ratingBox">
+                <div class="rating-popup">
+                  <div class="rating-title"><span class="stars ">★★★★☆</span>4.4 out of 5</div>
+                  <p style="font-size:12px">(222)global ratings</p>
+                  <div class="rating-row">
+                    <span class="rating-label">5 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:60%"></div>
+                    </div>
+                    <span class="percent">60%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">4 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:6%;animation-delay:.1s"></div>
+                    </div>
+                    <span class="percent">6%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">3 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:5%;animation-delay:.2s"></div>
+                    </div>
+                    <span class="percent">5%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">2 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:3%;animation-delay:.3s"></div>
+                    </div>
+                    <span class="percent">3%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">1 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:12%;"></div>
+                    </div>
+                    <span class="percent">12%</span>
+                  </div>
+                  <div class="customer-review"> See Customer-Review<i class="fa-solid fa-angle-right"></i></div>
+          </article>
+          <span class="bought">2K+ bought in past month</span><br>
+          <span class="symbol">PKR</span>
+          <span class="price">336,952<small>.23</small></span><br>
+          <span class="old-price">List: <del>PKR 300,552.23</del></span><br>
+          <span class="delivery">PKR 12,902.<small>45</small> delivery <b><Strong>Fri, Oct 28</Strong></b><br>
+            <small>Ships to Pakistan</small></span><br>
+          <span class="stock">In Stock</span><br>
+          <span class="energy">
+            <img src="assets/images/flower.jfif " height="19px" width="18px" alt="">
+            <span class="energy">Energy Efficiency <i class="fa-solid fa-angle-right"></i></span><br>
+            <button class="add-btn">Add to cart</button>
+            <p class="buying"> <span class="old-price">More Buying Choices</span><br>PKR 295,297.<small
+                class="price-small">58</small> <span class="energy-user"> ( 3+ used & new offers)</span></p>
+
+            <div class="colors">
+              <button class="color selected" style="background:#252833" aria-label="Black"></button>
+              <button class="color selected" style="background:#303b6b" aria-label="Blue"></button>
+              <button class="color selected" style="background:#45465c" aria-label="Gray"></button>
+              <button class="color selected" style="background:#222" aria-label="Dark"></button>
+              <button class="color selected" style="background:#c9cbd2" aria-label="Silver"></button>
+              <button class="color selected" style="background:#e0ded8" aria-label="White"></button>
+              <span class="options">+1</span>
+            </div>
+            <p class="message"></p>
+        </div>
+      </article>
+      <article class="product" data-name="Samsung Galaxy S26 Ultra 256GB" data-brand="Samsung" data-price="318395"
+        data-rating="4.6" data-category="Phones" data-seller="Other">
+        <img src="assets/images/phone 1.webp" alt="Samsung Galaxy smartphone">
+        <div>
+          <p class="sponsored">Sponsored</p>
+          <h3>Samsung Galaxy S26 Ultra, Unlocked Android Smartphone, 256GB, Black</h3>
+          <p class="description">
+            Privacy Display, Galaxy AI, AI Camera, Super Fast Charging,
+            Durable Battery, US 1 Year Warranty
+          </p>
+          <p class="options">Options :3 sizes</p>
+          <article>
+            <div class="rating" tabindex="0">
+              <span class="rate">4.6</span>
+              <span class="stars-rating">★★★★★</span>
+              <span class="arrow-a"><i class="fa-solid fa-caret-down"></i></span>
+              <span class="review-count">(2.1K)</span>
+              <div class="rating-box" id="ratingBox">
+                <div class="rating-popup">
+                  <div class="rating-title"><span class="stars ">★★★★☆</span>4.6 out of 5</div>
+                  <p style="font-size:12px">2,100 global ratings</p>
+                  <div class="rating-row">
+                    <span class="rating-label">5 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:74%"></div>
+                    </div>
+                    <span class="percent">74%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">4 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:6%;animation-delay:.1s"></div>
+                    </div>
+                    <span class="percent">6%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">3 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:5%;animation-delay:.2s"></div>
+                    </div>
+                    <span class="percent">5%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">2 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:3%;animation-delay:.3s"></div>
+                    </div>
+                    <span class="percent">3%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">1 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:12%;"></div>
+                    </div>
+                    <span class="percent">12%</span>
+                  </div>
+                  <div class="customer-review"> See Customer-Review<i class="fa-solid fa-angle-right"></i></div>
+          </article>
+          <span class="bought">2K+ bought in past month</span><br>
+          <span class="symbol">PKR</span>
+          <span class="price">318,952<small>.23</small></span><br>
+          <span class="old-price">List: <del>PKR 387,552.23</del></span><br>
+          <span class="delivery">PKR 12,202.<span class="price-small">45</span> delivery <b><Strong>Fri, Oct 23</Strong></b><br>
+            <small>Ships to Pakistan</small></span><br>
+          <span class="stock">In Stock</span><br>
+          <span class="energy">
+            <img src="assets/images/flower.jfif " height="19px" width="18px" alt="">
+            <span class="energy">Energy Efficiency <i class="fa-solid fa-angle-right"></i></span><br>
+            <button class="add-btn">Add to cart</button>
+            <p class="buying"> <span class="old-price">More Buying Choices</span><br>PKR 295,297.<span
+                class="price-small">58</span> <span class="energy-user"> ( 3+ used & new offers)</span></p>
+
+            <div class="colors">
+              <button class="color selected" style="background:#252833" aria-label="Black"></button>
+              <button class="color selected" style="background:#303b6b" aria-label="Blue"></button>
+              <button class="color selected" style="background:#45465c" aria-label="Gray"></button>
+              <button class="color selected" style="background:#222" aria-label="Dark"></button>
+              <button class="color selected" style="background:#c9cbd2" aria-label="Silver"></button>
+              <button class="color selected" style="background:#e0ded8" aria-label="White"></button>
+              <span class="options">+1</span>
+            </div>
+            <p class="message"></p>
+        </div>
+      </article>
+      <article class="product" data-name="Samsung Galaxy S26 Ultra 256GB" data-brand="Samsung" data-price="318395"
+        data-rating="4.6" data-category="Phones" data-seller="Other">
+        <img src="assets/images/phone 1.webp" alt="Samsung Galaxy smartphone">
+        <div>
+          <p class="sponsored">Sponsored</p>
+          <h3>Samsung Galaxy S26 Ultra, Unlocked Android Smartphone, 256GB, Black</h3>
+          <p class="description">
+            Privacy Display, Galaxy AI, AI Camera, Super Fast Charging,
+            Durable Battery, US 1 Year Warranty
+          </p>
+          <p class="options">Options :3 sizes</p>
+          <article>
+            <div class="rating" tabindex="0">
+              <span class="rate">4.6</span>
+              <span class="stars-rating">★★★★★</span>
+              <span class="arrow-a"><i class="fa-solid fa-caret-down"></i></span>
+              <span class="review-count">(2.1K)</span>
+              <div class="rating-box" id="ratingBox">
+                <div class="rating-popup">
+                  <div class="rating-title"><span class="stars ">★★★★☆</span>4.6 out of 5</div>
+                  <p style="font-size:12px">2,100 global ratings</p>
+                  <div class="rating-row">
+                    <span class="rating-label">5 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:74%"></div>
+                    </div>
+                    <span class="percent">74%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">4 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:6%;animation-delay:.1s"></div>
+                    </div>
+                    <span class="percent">6%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">3 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:5%;animation-delay:.2s"></div>
+                    </div>
+                    <span class="percent">5%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">2 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:3%;animation-delay:.3s"></div>
+                    </div>
+                    <span class="percent">3%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">1 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:12%;"></div>
+                    </div>
+                    <span class="percent">12%</span>
+                  </div>
+                  <div class="customer-review"> See Customer-Review<i class="fa-solid fa-angle-right"></i></div>
+          </article>
+          <span class="bought">2K+ bought in past month</span><br>
+          <span class="symbol">PKR</span>
+          <span class="price">318,952<span class="price-small">.23</span></span><br>
+          <span class="old-price">List: <del>PKR 387,552.23</del></span><br>
+          <span class="delivery">PKR 12,202.<small>45</small> delivery <b><Strong>Fri, Oct 23</Strong></b><br>
+            <small>Ships to Pakistan</small></span><br>
+          <span class="stock">In Stock</span><br>
+          <span class="energy">
+            <img src="assets/images/flower.jfif " height="19px" width="18px" alt="">
+            <span class="energy">Energy Efficiency <i class="fa-solid fa-angle-right"></i></span><br>
+            <button class="add-btn">Add to cart</button>
+            <p class="buying"> <span class="old-price">More Buying Choices</span><br>PKR 295,297.<span
+                class="price-small">58</span> <span class="energy-user"> ( 3+ used & new offers)</span></p>
+
+            <div class="colors">
+              <button class="color selected" style="background:#252833" aria-label="Black"></button>
+              <button class="color selected" style="background:#303b6b" aria-label="Blue"></button>
+              <button class="color selected" style="background:#45465c" aria-label="Gray"></button>
+              <button class="color selected" style="background:#222" aria-label="Dark"></button>
+              <button class="color selected" style="background:#c9cbd2" aria-label="Silver"></button>
+              <button class="color selected" style="background:#e0ded8" aria-label="White"></button>
+              <span class="options">+1</span>
+            </div>
+            <p class="message"></p>
+        </div>
+      </article>
+      <article class="product" data-name="Samsung Galaxy S26 Ultra 256GB" data-brand="Samsung" data-price="318395"
+        data-rating="4.6" data-category="Phones" data-seller="Other">
+        <img src="assets/images/phone 1.webp" alt="Samsung Galaxy smartphone">
+        <div>
+          <p class="sponsored">Sponsored</p>
+          <h3>Samsung Galaxy S26 Ultra, Unlocked Android Smartphone, 256GB, Black</h3>
+          <p class="description">
+            Privacy Display, Galaxy AI, AI Camera, Super Fast Charging,
+            Durable Battery, US 1 Year Warranty
+          </p>
+          <p class="options">Options :3 sizes</p>
+          <article>
+            <div class="rating" tabindex="0">
+              <span class="rate">4.6</span>
+              <span class="stars-rating">★★★★★</span>
+              <span class="arrow-a"><i class="fa-solid fa-caret-down"></i></span>
+              <span class="review-count">(2.1K)</span>
+              <div class="rating-box" id="ratingBox">
+                <div class="rating-popup">
+                  <div class="rating-title"><span class="stars ">★★★★☆</span>4.6 out of 5</div>
+                  <p style="font-size:12px">2,100 global ratings</p>
+                  <div class="rating-row">
+                    <span class="rating-label">5 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:74%"></div>
+                    </div>
+                    <span class="percent">74%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">4 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:6%;animation-delay:.1s"></div>
+                    </div>
+                    <span class="percent">6%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">3 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:5%;animation-delay:.2s"></div>
+                    </div>
+                    <span class="percent">5%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">2 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:3%;animation-delay:.3s"></div>
+                    </div>
+                    <span class="percent">3%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">1 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:12%;"></div>
+                    </div>
+                    <span class="percent">12%</span>
+                  </div>
+                  <div class="customer-review"> See Customer-Review<i class="fa-solid fa-angle-right"></i></div>
+          </article>
+          <span class="bought">2K+ bought in past month</span><br>
+          <span class="symbol">PKR</span>
+          <span class="price">318,952<small>.23</small></span><br>
+          <span class="old-price">List: <del>PKR 387,552.23</del></span><br>
+          <span class="delivery">PKR 12,202.<small>45</small> delivery <b><Strong>Fri, Oct 23</Strong></b><br>
+            <small>Ships to Pakistan</small></span><br>
+          <span class="stock">In Stock</span><br>
+          <span class="energy">
+            <img src="assets/images/flower.jfif " height="19px" width="18px" alt="">
+            <span class="energy">Energy Efficiency <i class="fa-solid fa-angle-right"></i></span><br>
+            <button class="add-btn">Add to cart</button>
+            <p class="buying"> <span class="old-price">More Buying Choices</span><br>PKR 295,297.<small
+                class="price-small">58</small> <span class="energy"> ( 3+ used & new offers)</span></p>
+
+            <div class="colors">
+              <button class="color selected" style="background:#252833" aria-label="Black"></button>
+              <button class="color selected" style="background:#303b6b" aria-label="Blue"></button>
+              <button class="color selected" style="background:#45465c" aria-label="Gray"></button>
+              <button class="color selected" style="background:#222" aria-label="Dark"></button>
+              <button class="color selected" style="background:#c9cbd2" aria-label="Silver"></button>
+              <button class="color selected" style="background:#e0ded8" aria-label="White"></button>
+              <span class="options">+1</span>
+            </div>
+            <p class="message"></p>
+        </div>
+      </article>
+      <article class="product" data-name="Samsung Galaxy S26 Ultra 256GB" data-brand="Samsung" data-price="318395"
+        data-rating="4.6" data-category="Phones" data-seller="Other">
+        <img src="assets/images/phone 1.webp" alt="Samsung Galaxy smartphone">
+        <div>
+          <p class="sponsored">Sponsored</p>
+          <h3>Samsung Galaxy S26 Ultra, Unlocked Android Smartphone, 256GB, Black</h3>
+          <p class="description">
+            Privacy Display, Galaxy AI, AI Camera, Super Fast Charging,
+            Durable Battery, US 1 Year Warranty
+          </p>
+          <p class="options">Options :3 sizes</p>
+          <article>
+            <div class="rating" tabindex="0">
+              <span class="rate">4.6</span>
+              <span class="stars-rating">★★★★★</span>
+              <span class="arrow-a"><i class="fa-solid fa-caret-down"></i></span>
+              <span class="review-count">(2.1K)</span>
+              <div class="rating-box" id="ratingBox">
+                <div class="rating-popup">
+                  <div class="rating-title"><span class="stars ">★★★★☆</span>4.6 out of 5</div>
+                  <p style="font-size:12px">2,100 global ratings</p>
+                  <div class="rating-row">
+                    <span class="rating-label">5 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:74%"></div>
+                    </div>
+                    <span class="percent">74%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">4 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:6%;animation-delay:.1s"></div>
+                    </div>
+                    <span class="percent">6%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">3 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:5%;animation-delay:.2s"></div>
+                    </div>
+                    <span class="percent">5%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">2 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:3%;animation-delay:.3s"></div>
+                    </div>
+                    <span class="percent">3%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">1 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:12%;"></div>
+                    </div>
+                    <span class="percent">12%</span>
+                  </div>
+                  <div class="customer-review"> See Customer-Review<i class="fa-solid fa-angle-right"></i></div>
+          </article>
+          <span class="bought">2K+ bought in past month</span><br>
+          <span class="symbol">PKR</span>
+          <span class="price">318,952<small>.23</small></span><br>
+          <span class="old-price">List: <del>PKR 387,552.23</del></span><br>
+          <span class="delivery">PKR 12,202.<small>45</small> delivery <b><Strong>Fri, Oct 23</Strong></b><br>
+            <small>Ships to Pakistan</small></span><br>
+          <span class="stock">In Stock</span><br>
+          <span class="energy">
+            <img src="assets/images/flower.jfif " height="19px" width="18px" alt="">
+            <span class="energy">Energy Efficiency <i class="fa-solid fa-angle-right"></i></span><br>
+            <button class="add-btn">Add to cart</button>
+            <p class="buying"> <span class="old-price">More Buying Choices</span><br>PKR 295,297.<small
+                class="price-small">58</small> <span class="energy"> ( 3+ used & new offers)</span></p>
+
+            <div class="colors">
+              <button class="color selected" style="background:#252833" aria-label="Black"></button>
+              <button class="color selected" style="background:#303b6b" aria-label="Blue"></button>
+              <button class="color selected" style="background:#45465c" aria-label="Gray"></button>
+              <button class="color selected" style="background:#222" aria-label="Dark"></button>
+              <button class="color selected" style="background:#c9cbd2" aria-label="Silver"></button>
+              <button class="color selected" style="background:#e0ded8" aria-label="White"></button>
+              <span class="options">+1</span>
+            </div>
+            <p class="message"></p>
+        </div>
+      </article>
+      <article class="product" data-name="Samsung Galaxy S26 Ultra 256GB" data-brand="Samsung" data-price="318395"
+        data-rating="4.6" data-category="Phones" data-seller="Other">
+        <img src="assets/images/phone 1.webp" alt="Samsung Galaxy smartphone">
+        <div>
+          <p class="sponsored">Sponsored</p>
+          <h3>Samsung Galaxy S26 Ultra, Unlocked Android Smartphone, 256GB, Black</h3>
+          <p class="description">
+            Privacy Display, Galaxy AI, AI Camera, Super Fast Charging,
+            Durable Battery, US 1 Year Warranty
+          </p>
+          <p class="options">Options :3 sizes</p>
+          <article>
+            <div class="rating" tabindex="0">
+              <span class="rate">4.6</span>
+              <span class="stars-rating">★★★★★</span>
+              <span class="arrow-a"><i class="fa-solid fa-caret-down"></i></span>
+              <span class="review-count">(2.1K)</span>
+              <div class="rating-box" id="ratingBox">
+                <div class="rating-popup">
+                  <div class="rating-title"><span class="stars ">★★★★☆</span>4.6 out of 5</div>
+                  <p style="font-size:12px">2,100 global ratings</p>
+                  <div class="rating-row">
+                    <span class="rating-label">5 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:74%"></div>
+                    </div>
+                    <span class="percent">74%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">4 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:6%;animation-delay:.1s"></div>
+                    </div>
+                    <span class="percent">6%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">3 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:5%;animation-delay:.2s"></div>
+                    </div>
+                    <span class="percent">5%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">2 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:3%;animation-delay:.3s"></div>
+                    </div>
+                    <span class="percent">3%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">1 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:12%;"></div>
+                    </div>
+                    <span class="percent">12%</span>
+                  </div>
+                  <div class="customer-review"> See Customer-Review<i class="fa-solid fa-angle-right"></i></div>
+          </article>
+          <span class="bought">2K+ bought in past month</span><br>
+          <span class="symbol">PKR</span>
+          <span class="price">318,952<small>.23</small></span><br>
+          <span class="old-price">List: <del>PKR 387,552.23</del></span><br>
+          <span class="delivery">PKR 12,202.<small>45</small> delivery <b><Strong>Fri, Oct 23</Strong></b><br>
+            <small>Ships to Pakistan</small></span><br>
+          <span class="stock">In Stock</span><br>
+          <span class="energy">
+            <img src="assets/images/flower.jfif " height="19px" width="18px" alt="">
+            <span class="energy">Energy Efficiency <i class="fa-solid fa-angle-right"></i></span><br>
+            <button class="add-btn">Add to cart</button>
+            <p class="buying"> <span class="old-price">More Buying Choices</span><br>PKR 295,297.<small
+                class="price-small">58</small> <span class="energy"> ( 3+ used & new offers)</span></p>
+
+            <div class="colors">
+              <button class="color selected" style="background:#252833" aria-label="Black"></button>
+              <button class="color selected" style="background:#303b6b" aria-label="Blue"></button>
+              <button class="color selected" style="background:#45465c" aria-label="Gray"></button>
+              <button class="color selected" style="background:#222" aria-label="Dark"></button>
+              <button class="color selected" style="background:#c9cbd2" aria-label="Silver"></button>
+              <button class="color selected" style="background:#e0ded8" aria-label="White"></button>
+              <span class="options">+1</span>
+            </div>
+            <p class="message"></p>
+        </div>
+      </article>
+      <article class="product" data-name="Samsung Galaxy S26 Ultra 256GB" data-brand="Samsung" data-price="318395"
+        data-rating="4.6" data-category="Phones" data-seller="Other">
+        <img src="assets/images/phone 1.webp" alt="Samsung Galaxy smartphone">
+        <div>
+          <p class="sponsored">Sponsored</p>
+          <h3>Samsung Galaxy S26 Ultra, Unlocked Android Smartphone, 256GB, Black</h3>
+          <p class="description">
+            Privacy Display, Galaxy AI, AI Camera, Super Fast Charging,
+            Durable Battery, US 1 Year Warranty
+          </p>
+          <p class="options">Options :3 sizes</p>
+          <article>
+            <div class="rating" tabindex="0">
+              <span class="rate">4.6</span>
+              <span class="stars-rating">★★★★★</span>
+              <span class="arrow-a"><i class="fa-solid fa-caret-down"></i></span>
+              <span class="review-count">(2.1K)</span>
+              <div class="rating-box" id="ratingBox">
+                <div class="rating-popup">
+                  <div class="rating-title"><span class="stars ">★★★★☆</span>4.6 out of 5</div>
+                  <p style="font-size:12px">2,100 global ratings</p>
+                  <div class="rating-row">
+                    <span class="rating-label">5 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:74%"></div>
+                    </div>
+                    <span class="percent">74%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">4 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:6%;animation-delay:.1s"></div>
+                    </div>
+                    <span class="percent">6%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">3 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:5%;animation-delay:.2s"></div>
+                    </div>
+                    <span class="percent">5%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">2 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:3%;animation-delay:.3s"></div>
+                    </div>
+                    <span class="percent">3%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">1 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:12%;"></div>
+                    </div>
+                    <span class="percent">12%</span>
+                  </div>
+                  <div class="customer-review"> See Customer-Review<i class="fa-solid fa-angle-right"></i></div>
+          </article>
+          <span class="bought">2K+ bought in past month</span><br>
+          <span class="symbol">PKR</span>
+          <span class="price">318,952<small>.23</small></span><br>
+          <span class="old-price">List: <del>PKR 387,552.23</del></span><br>
+          <span class="delivery">PKR 12,202.<small>45</small> delivery <b><Strong>Fri, Oct 23</Strong></b><br>
+            <small>Ships to Pakistan</small></span><br>
+          <span class="stock">In Stock</span><br>
+          <span class="energy">
+            <img src="assets/images/flower.jfif " height="19px" width="18px" alt="">
+            <span class="energy">Energy Efficiency <i class="fa-solid fa-angle-right"></i></span><br>
+            <button class="add-btn">Add to cart</button>
+            <p class="buying"> <span class="old-price">More Buying Choices</span><br>PKR 295,297.<small
+                class="price-small">58</small> <span class="energy"> ( 3+ used & new offers)</span></p>
+
+            <div class="colors">
+              <button class="color selected" style="background:#252833" aria-label="Black"></button>
+              <button class="color selected" style="background:#303b6b" aria-label="Blue"></button>
+              <button class="color selected" style="background:#45465c" aria-label="Gray"></button>
+              <button class="color selected" style="background:#222" aria-label="Dark"></button>
+              <button class="color selected" style="background:#c9cbd2" aria-label="Silver"></button>
+              <button class="color selected" style="background:#e0ded8" aria-label="White"></button>
+              <span class="options">+1</span>
+            </div>
+            <p class="message"></p>
+        </div>
+      </article>
+      <article class="product" data-name="Samsung Galaxy S26 Ultra 256GB" data-brand="Samsung" data-price="318395"
+        data-rating="4.6" data-category="Phones" data-seller="Other">
+        <img src="assets/images/phone 1.webp" alt="Samsung Galaxy smartphone">
+        <div>
+          <p class="sponsored">Sponsored</p>
+          <h3>Samsung Galaxy S26 Ultra, Unlocked Android Smartphone, 256GB, Black</h3>
+          <p class="description">
+            Privacy Display, Galaxy AI, AI Camera, Super Fast Charging,
+            Durable Battery, US 1 Year Warranty
+          </p>
+          <p class="options">Options :3 sizes</p>
+          <article>
+            <div class="rating" tabindex="0">
+              <span class="rate">4.6</span>
+              <span class="stars-rating">★★★★★</span>
+              <span class="arrow-a"><i class="fa-solid fa-caret-down"></i></span>
+              <span class="review-count">(2.1K)</span>
+              <div class="rating-box" id="ratingBox">
+                <div class="rating-popup">
+                  <div class="rating-title"><span class="stars ">★★★★☆</span>4.6 out of 5</div>
+                  <p style="font-size:12px">2,100 global ratings</p>
+                  <div class="rating-row">
+                    <span class="rating-label">5 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:74%"></div>
+                    </div>
+                    <span class="percent">74%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">4 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:6%;animation-delay:.1s"></div>
+                    </div>
+                    <span class="percent">6%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">3 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:5%;animation-delay:.2s"></div>
+                    </div>
+                    <span class="percent">5%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">2 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:3%;animation-delay:.3s"></div>
+                    </div>
+                    <span class="percent">3%</span>
+                  </div>
+
+                  <div class="rating-row">
+                    <span class="rating-label">1 star</span>
+                    <div class="bar">
+                      <div class="fill" style="--rating-width:12%;"></div>
+                    </div>
+                    <span class="percent">12%</span>
+                  </div>
+                  <div class="customer-review"> See Customer-Review<i class="fa-solid fa-angle-right"></i></div>
+          </article>
+          <span class="bought">2K+ bought in past month</span><br>
+          <span class="symbol">PKR</span>
+          <span class="price">318,952<small>.23</small></span><br>
+          <span class="old-price">List: <del>PKR 387,552.23</del></span><br>
+          <span class="delivery">PKR 12,202.<small>45</small> delivery <b><Strong>Fri, Oct 23</Strong></b><br>
+            <small>Ships to Pakistan</small></span><br>
+          <span class="stock">In Stock</span><br>
+          <span class="energy">
+            <img src="assets/images/flower.jfif " height="19px" width="18px" alt="">
+            <span class="energy">Energy Efficiency <i class="fa-solid fa-angle-right"></i></span><br>
+            <button class="add-btn">Add to cart</button>
+            <p class="buying"> <span class="old-price">More Buying Choices</span><br>PKR 295,297.<small
+                class="price-small">58</small> <span class="energy"> ( 3+ used & new offers)</span></p>
+
+            <div class="colors">
+              <button class="color selected" style="background:#252833" aria-label="Black"></button>
+              <button class="color selected" style="background:#303b6b" aria-label="Blue"></button>
+              <button class="color selected" style="background:#45465c" aria-label="Gray"></button>
+              <button class="color selected" style="background:#222" aria-label="Dark"></button>
+              <button class="color selected" style="background:#c9cbd2" aria-label="Silver"></button>
+              <button class="color selected" style="background:#e0ded8" aria-label="White"></button>
+              <span class="options">+1</span>
+            </div>
+            <p class="message"></p>
+        </div>
+      </article>
+      <div class="no-results" id="noResults">No products found. Try changing your search or filters.</div>
+    </section>
+  </main>
+
+   <!---------------------Footer------------------------>
+    <button class="back-top" onclick="backToTop()">Back to top</button>
+
+    <footer>
+      <div class="footer-main">
+        <div class="footer-columns">
+          <div class="footer-column">
+            <h3>Get to Know Us</h3>
+            <a href="https://www.amazon.jobs/" target="_blank">Careers</a>
+            <a
+              href="https://blog.aboutamazon.com/?utm_source=gateway&utm_medium=footer/"
+              target="_blank"
+              >Blog</a
+            >
+            <a
+              href="https://www.aboutamazon.com/?utm_source=gateway&utm_medium=footer"
+              target="_blank"
+              >About Amazon</a
+            >
+            <a href="https://www.amazon.com/ir" target="_blank"
+              >Investor Relations</a
+            >
+            <a
+              href="https://www.amazon.com/gp/browse.html?node=2102313011&ref_=footer_devices"
+              target="_blank"
+              >Amazon Devices</a
+            >
+            <a href="https://www.amazon.science/" target="_blank"
+              >Amazon Science</a
+            >
+          </div>
+
+          <div class="footer-column">
+            <h3>Make Money with Us</h3>
+            <a
+              href="https://services.amazon.com/sell.html?ld=AZFSSOA&ref_=footer_soa"
+              target="_blank"
+              >Sell products on Amazon</a
+            >
+            <a
+              href="https://services.amazon.com/amazon-business.html?ld=usb2bunifooter&ref_=footer_b2b"
+              target="_blank"
+              >Sell on Amazon Business</a
+            >
+            <a href="https://developer.amazon.com/ " target="_blank"
+              >Become an Affiliate</a
+            >
+            <a
+              href="https://advertising.amazon.com/?ref=ext_amzn_ftr"
+              target="_blank"
+              >Advertise Your Products</a
+            >
+            <a
+              href="https://www.amazon.com/gp/seller-account/mm-summary-page.html?ld=AZFooterSelfPublish&topic=200260520&ref_=footer_publishing"
+              target="_blank"
+              >Self-Publish with Us</a
+            >
+          </div>
+
+          <div class="footer-column">
+            <h3>Amazon Payment Products</h3>
+            <a
+              href="https://www.amazon.com/dp/B07984JN3L?plattr=ACOMFO&ie=UTF-8"
+              target="_blank"
+              >Amazon Business Card</a
+            >
+            <a
+              href="https://www.amazon.com/gp/browse.html?node=16218619011&ref_=footer_swp"
+              target="_blank"
+              >Shop with Points</a
+            >
+            <a
+              href="https://www.amazon.com/dp/B0CHTVMXZJ?th=1?ref_=footer_reload_us"
+              target="_blank"
+              >Reload Your Balance</a
+            >
+            <a
+              href="https://www.amazon.com/gp/browse.html?node=388305011&ref_=footer_tfx"
+              target="_blank"
+              >Amazon Currency Converter</a
+            >
+          </div>
+
+          <div class="footer-column">
+            <h3>Let Us Help You</h3>
+            <a
+              href="https://www.amazon.com/gp/css/homepage.html?ref_=footer_ya"
+              target="_blank"
+              >Your Account</a
+            >
+            <a
+              href="https://www.amazon.com/gp/css/order-history?ref_=footer_yo"
+              target="_blank"
+              >Your Orders</a
+            >
+            <a
+              href="https://www.amazon.com/gp/help/customer/display.html?nodeId=468520&ref_=footer_shiprates"
+              target="_blank"
+              >Shipping Rates & Policies</a
+            >
+            <a
+              href="https://www.amazon.com/gp/css/returns/homepage.html?ref_=footer_hy_f_4"
+              target="_blank"
+              >Returns & Replacements</a
+            >
+            <a
+              href="https://www.amazon.com/gp/help/customer/display.html?nodeId=508510&ref_=footer_gw_m_b_he"
+              target="_blank"
+              >Help</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <a class="logo" href="https://www.amazon.com/" target="_blank"> </a>
+
+        <select id="language" onchange="updateFooter()">
+          <option value="English" class="fa-solid fa-earth-americas">
+            English
+          </option>
+          <option value="Urdu">اردو</option>
+          <option value="Spanish">Español</option>
+          <option value="French">Français</option>
+        </select>
+
+        <select id="currency" onchange="updateFooter()">
+          <a
+            href="https://www.amazon.com/customer-preferences/edit?ie=UTF8&ref_=footer_cop&preferencesReturnUrl=%2Fref%3Dnav_logoref%3Dnav_logo"
+            target="_blank"
+          >
+            <option value="PKR">PKR - Pakistani Rupee</option></a
+          >
+
+          <option value="USD">USD - US Dollar</option>
+          <option value="GBP">GBP - British Pound</option>
+          <option value="EUR">EUR - Euro</option>
+          <option value="INR">INR - Indian Rupee</option>
+        </select>
+
+        <select id="country" onchange="updateFooter()">
+          <option value="Pakistan">Pakistan</option>
+          <option value="United States">United States</option>
+          <option value="United Kingdom">United Kingdom</option>
+          <option value="India">India</option>
+          <option value="Canada">Canada</option>
+        </select>
+      </div>
+
+      <p class="status" id="status">
+        Language: English | Currency: PKR | Country: Pakistan
+      </p>
+    </footer>
+
+    <script>
+      function backToTop() {
+        window.scrollTo({
+          top: 0,
+          behavior: "smooth",
+        });
+      }
+
+      function updateFooter() {
+        const language = document.getElementById("language").value;
+        const currency = document.getElementById("currency").value;
+        const country = document.getElementById("country").value;
+
+        document.getElementById("status").textContent =
+          "Language: " +
+          language +
+          " | Currency: " +
+          currency +
+          " | Country: " +
+          country;
+      }
+    </script>
+   <!----------------------Rating Section-------------------------->
+  <script>
+    // RATINGS: CLICK TO KEEP POPUP OPEN
+    document.querySelectorAll(".rating").forEach(function (rating) {
+      rating.addEventListener("click", function (event) {
+        if (event.target.closest(".rating-close") ||
+          event.target.closest(".rating-popup a")) return;
+
+        rating.classList.toggle("open");
+      });
+    });
+
+
+    // animation SELECTION
+    const box = document.getElementById("ratingBox");
+
+    box.addEventListener("mouseenter", () => {
+      box.classList.remove("open");
+      void box.offsetWidth;
+      box.classList.add("open");
+    });
+
+    box.addEventListener("click", (event) => {
+      event.stopPropagation();
+
+      if (!box.classList.contains("open")) {
+        box.classList.add("open");
+      }
+    });
+
+    document.addEventListener("click", () => {
+      box.classList.remove("open");
+    });
+    const ratingBox = document.querySelector(".rating-box");
+
+    ratingBox.addEventListener("click", function (event) {
+      event.stopPropagation();
+      ratingBox.classList.toggle("open");
+    });
+
+    document.addEventListener("click", function () {
+      ratingBox.classList.remove("open");
+    });
+
+
+
+    // COLOR SELECTION
+    document.querySelectorAll(".colors").forEach(function (group) {
+      group.querySelectorAll(".color").forEach(function (button) {
+        button.addEventListener("click", function () {
+          group.querySelectorAll(".color").forEach(function (color) {
+            color.classList.remove("selected");
+          });
+          button.classList.add("selected");
+        });
+      });
+    });
+
+    // CLOSE RATINGS WHEN CLICKING OUTSIDE
+    document.addEventListener("click", function (event) {
+      document.querySelectorAll(".rating.open").forEach(function (rating) {
+        if (!rating.contains(event.target)) {
+          rating.classList.remove("open");
+        }
+      });
+    });
+    // Cart
+    let cart = [];
+
+    function notify(text) {
+      const message = document.getElementById("message");
+      message.textContent = text;
+      message.style.display = "block";
+    }
+
+    function addToCart(button) {
+      const product = button.closest(".product");
+      cart.push(product.dataset.name);
+      document.getElementById("cartCount").textContent = cart.length;
+      notify(product.dataset.name + " added to cart!");
+    }
+
+    function showCart() {
+      notify(cart.length ? "Cart: " + cart.join(", ") : "Your cart is empty.");
+    }
+
+    function quickSearch(term) {
+      document.getElementById("searchInput").value = term;
+      applyFilters();
+    }
+
+    function filterCategory(category) {
+      document.getElementById("searchCategory").value = category;
+      document.querySelectorAll('input[name="department"]').forEach(el => {
+        el.checked = el.value === category;
+      });
+      applyFilters();
+    }
+
+    function applyFilters() {
+      const query = document.getElementById("searchInput").value.trim().toLowerCase();
+      const price = document.querySelector('input[name="price"]:checked')?.value || "all";
+      const rating = document.querySelector('input[name="rating"]:checked')?.value;
+
+      const brands = [...document.querySelectorAll('input[name="brand"]:checked')].map(el => el.value);
+      const sellers = [...document.querySelectorAll('input[name="seller"]:checked')].map(el => el.value);
+      const departments = [...document.querySelectorAll('input[name="department"]:checked')].map(el => el.value);
+
+      let count = 0;
+
+      document.querySelectorAll(".product").forEach(product => {
+        const name = product.dataset.name.toLowerCase();
+        const productPrice = Number(product.dataset.price);
+        let show = !query || query.includes("best sellers") || name.includes(query);
+
+        if (brands.length && !brands.includes(product.dataset.brand)) show = false;
+        if (sellers.length && !sellers.includes(product.dataset.seller)) show = false;
+        if (departments.length && !departments.includes("All") && !departments.includes(product.dataset.category)) show = false;
+        if (rating && Number(product.dataset.rating) < Number(rating)) show = false;
+
+        if (price === "low" && productPrice >= 10000) show = false;
+        if (price === "mid" && (productPrice < 10000 || productPrice > 100000)) show = false;
+        if (price === "high" && productPrice <= 100000) show = false;
+
+        product.style.display = show ? "grid" : "none";
+        if (show) count++;
+      });
+
+      document.getElementById("noResults").style.display = count ? "none" : "block";
+      document.getElementById("resultCount").textContent =
+        count + ' products found for "' + (query || "all products") + '"';
+    }
+
+    document.getElementById("searchForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+      applyFilters();
+    });
+
+    function sortProducts() {
+      const mode = document.getElementById("sort").value;
+      const container = document.getElementById("products");
+      const items = [...container.querySelectorAll(".product")];
+
+      items.sort((a, b) => {
+        if (mode === "low") return Number(a.dataset.price) - Number(b.dataset.price);
+        if (mode === "high") return Number(b.dataset.price) - Number(a.dataset.price);
+        if (mode === "name") return a.dataset.name.localeCompare(b.dataset.name);
+        return 0;
+      });
+
+      items.forEach(item => container.appendChild(item));
+      applyFilters();
+    }
+
+    function resetPage() {
+      document.getElementById("searchInput").value = "";
+      document.getElementById("searchCategory").value = "All";
+      document.getElementById("sort").value = "default";
+
+      document.querySelectorAll('input[type="checkbox"]').forEach(el => el.checked = false);
+      document.querySelectorAll('input[name="price"]').forEach(el => el.checked = el.value === "all");
+      document.querySelectorAll('input[name="rating"]').forEach(el => el.checked = false);
+      document.querySelectorAll('input[name="department"]').forEach(el => el.checked = el.value === "All");
+
+      document.getElementById("message").style.display = "none";
+      applyFilters();
+    }
+
+    applyFilters();
+  </script>
+
+
+</body>
+
+</html>

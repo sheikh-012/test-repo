@@ -1,0 +1,177 @@
+/* ===== BODY BACKGROUND CHANGE HERE ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #111;
+}
+
+/* ===== AMAZON LOGO ===== */
+.logo {
+  margin-left:45%;
+  background-image:url("assets/images/black.png");  
+  width:15%;
+  height:150px;
+}
+ 
+
+/* ===== SIGN-IN CARD ===== */
+.signin-card {
+  width: 100%;
+  max-width: 380px;
+  margin: -45px auto;
+  border: 2px solid #edecec;
+  border-radius: 8px;
+  padding: 20px 30px;
+  bottom:10px;
+}
+
+/* ===== HEADING ===== */
+h1 {
+  font-size: 32px;
+  line-height: 1.35;
+  font-weight:bold;
+  margin: 0 0 12px;
+}
+
+/* ===== INPUT LABEL ===== */
+label {
+  display: block;
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 7px;
+}
+
+/* ===== INPUT BOX ===== */
+input {
+  width: 100%;
+  height: 44px;
+  padding: 8px 10px;
+  font-size: 16px;
+  border: 1px solid #888c8c;
+  border-radius: 5px;
+  outline: none;
+  box-shadow: 0 1px 2px #0002;
+}
+
+input:focus {
+  border-color: #007185;
+  box-shadow: 0 0 0 3px #c8f3fa;
+}
+
+/* ===== YELLOW BUTTON ===== */
+.continue-btn {
+  width: 100%;
+  height: 39px;
+  margin-top: 13px;
+  background: #ffd814;
+  border: 1px solid #fcd200;
+  border-radius: 22px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.continue-btn:hover {
+  background: #f7ca00;
+}
+
+/* ===== MESSAGE ===== */
+.message {
+  display: none;
+  margin-top: 12px;
+  padding: 10px;
+  border: 1px solid #c40000;
+  border-radius: 5px;
+  color: #b12704;
+  font-size: 14px;
+}
+
+/* ===== TERMS TEXT ===== */
+.terms {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-top: 20px;
+}
+
+a {
+  color: #2165a6;
+  text-decoration:none;
+  cursor: pointer;
+}
+
+.help {
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+/* ===== BUSINESS ACCOUNT ===== */
+.business {
+  max-width: 375px;
+  margin: 32px auto 0;
+  padding: 22px 0;
+  border-top: 1px solid #b6b6b6;
+  font-size: 16px;
+}
+
+.business p {
+  margin: 12px 0 0;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  margin-top: 75px;
+  border-top: 1px solid #d0d0d0;
+  padding: 30px 10px;
+  text-align: center;
+  color: #565959;
+  font-size: 13px;
+}
+fo
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 20%;
+  margin-bottom: 16px;
+}
+footer a {
+  text-decoration: none;
+  
+}
+a:hover{
+    color: #042645;
+    text-decoration: underline;
+}
+
+.copyright {
+  margin-top: 12px;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 500px) {
+  .logo {
+    margin-top: 20px;
+  }
+
+  .signin-card {
+    max-width: none;
+    border: none;
+    padding: 20px 22px;
+  }
+
+  h1 {
+    font-size: 29px;
+  }
+
+  .business {
+    margin: 15px 22px 0;
+  }
+
+  footer {
+    margin-top: 35px;
+  }
+}

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hancock Publishers Hero</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #fffaf8;
+      color: #202b3a;
+    }
+
+    /* NAVBAR */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 6%;
+      gap: 20px;
+      background: white;
+    }
+
+    .logo {
+      color: #a95353;
+      font-size: 23px;
+      font-weight: bold;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 22px;
+      list-style: none;
+    }
+
+    nav a {
+      color: #202b3a;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    /* HERO ROW */
+    .hero {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 35px;
+      padding: 65px 6%;
+      min-height: 570px;
+      overflow: hidden;
+    }
+
+    /* LEFT COLUMN */
+    .content {
+      flex: 1.2;
+      min-width: 0;
+    }
+
+    .tag {
+      color: #a95353;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(30px, 3.3vw, 47px);
+      line-height: 1.2;
+      margin-bottom: 22px;
+    }
+
+    h1 em {
+      display: block;
+      color: #b45d5d;
+      font-weight: normal;
+      margin-top: 5px;
+    }
+
+    .description {
+      line-height: 1.8;
+      color: #526070;
+      margin-bottom: 18px;
+    }
+
+    .features {
+      padding-left: 18px;
+      line-height: 2;
+      font-size: 14px;
+      margin-bottom: 25px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    button {
+      padding: 14px 19px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: 0.3s;
+      font-weight: bold;
+    }
+
+    .dark-btn {
+      background: #151b24;
+      color: white;
+    }
+
+    .consult-btn {
+      background: #bd6848;
+      color: white;
+    }
+
+    button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 7px 18px #0002;
+    }
+
+   
+
+    /* RESPONSIVE */
+    @media (max-width: 850px) {
+      nav ul {
+        display: none;
+      }
+
+      .hero {
+        gap: 20px;
+        padding: 45px 5%;
+      }
+
+      h1 {
+        font-size: 30px;
+      }
+
+      .visual img {
+        height: 360px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        flex-direction: column;
+        padding: 35px 6%;
+      }
+
+      .content,
+      .visual {
+        width: 100%;
+        flex: auto;
+      }
+
+      .visual {
+        width: 100%;
+      }
+
+      .visual img {
+        height: 350px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo">hancock<br>publishers</div>
+
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">About Us</a></li>
+      <li><a href="#">Portfolio</a></li>
+      <li><a href="#">Reviews</a></li>
+      <li><a href="#">Blogs</a></li>
+    </ul>
+
+    <button class="consult-btn"
+      onclick="consultation()">
+      FREE CONSULTATION
+    </button>
+  </nav>
+
+  <section class="hero">
+
+    <!-- LEFT CONTENT -->
+    <div class="content">
+      <p class="tag">- Built Around You</p>
+
+      <h1>
+        A Book Publishing Company That
+        <em>Takes Your Manuscript to Market</em>
+      </h1>
+
+      <p class="description">
+        Hancock Publishers is a full-service book
+        publishing company in the USA. Our editors,
+        designers, and marketers help authors publish
+        their books in print, eBook and audiobook formats.
+      </p>
+
+      <ul class="features">
+        <li>A dedicated specialist for your project</li>
+        <li>A written publishing plan and budget</li>
+        <li>Full ownership of your book rights</li>
+        <li>Distribution and marketing support</li>
+      </ul>
+
+      <div class="buttons">
+        <button class="dark-btn"
+          onclick="getStarted()">
+          GET STARTED
+        </button>
+
+        <button class="consult-btn"
+          onclick="consultation()">
+          BOOK A FREE CONSULTATION
+        </button>
+      </div>
+    </div>
+
+    <!-- RIGHT IMAGE -->
+    <div class="visual">
+      <div class="blob"></div>
+
+      <img
+        src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=85"
+        alt="Portrait of a woman"
+      >
+    </div>
+
+  </section>
+
+  <script>
+    function getStarted() {
+      alert("Welcome! Let's start your publishing journey.");
+    }
+
+    function consultation() {
+      alert("Thank you! Please contact us to arrange a consultation.");
+    }
+  </script>
+
+</body>
+</html>

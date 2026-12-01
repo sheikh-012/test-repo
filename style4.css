@@ -1,0 +1,38 @@
+ body{
+    text-align: center;
+}
+div{
+    border:2px solid black;
+    display: inline-block;
+    height:150px;
+    width: 100px; 
+}
+#container{
+    height:300px;
+    width: 600px;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    /* align-items:flex-start; */
+    /* align-content: flex-start; */
+ 
+}
+#Box-1{
+    background-color: rgb(255, 68, 0);
+    height: 50px;
+    
+     
+}
+#Box-2{
+    background-color: rgb(0, 13, 255);
+     
+}
+#Box-3{
+    background-color: rgb(0, 255, 13);
+    height: 70px;
+}
+#Box-4{
+    background-color: rgb(0, 238, 255);
+    align-self: flex-start;
+}

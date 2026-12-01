@@ -1,0 +1,168 @@
+
+/* Basic Body Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: aliceblue;
+    color: black;
+    text-align: start;
+    margin: 0;
+    padding: 15px;
+    font-family: Arial, sans-serif;
+}
+
+/* Table Styling */
+table {
+    width: 90%;
+    max-width: 100%;
+    border-collapse: collapse;
+    margin: 20px auto;
+}
+
+td,
+th {
+    border: 1px solid black;
+    padding: 15px;
+    /* text-align: center; */
+    overflow-wrap: break-word;
+}
+
+tr {
+    background-color: rgb(140, 206, 218);
+}
+
+/* Red Section */
+.red {
+    background-color: rgb(6, 122, 122);
+}
+
+/* Inner Section */
+.inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Remove List Style */
+#remove {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Progress Containers */
+.progress1,
+.progress2,
+.progress3,
+.progress4 {
+    width: 50%;
+    max-width: 100%;
+    background: #18493a;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 10px 0;
+}
+
+/* Progress Bars */
+#progress-bar1,
+#progress-bar2,
+#progress-bar3,
+#progress-bar4 {
+    width: 50%;
+    background: rgb(4, 127, 73);
+    color: white;
+    text-align: center;
+    padding: 5px;
+    border-radius: 9px;
+}
+
+/* Button */
+button {
+    background: rgb(4, 127, 73);
+    color: rgb(251, 245, 245);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Outer Section */
+.outer {
+    display: inline-block;
+    text-align: center;
+    width: 50%;
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+/* Tablet Responsive */
+@media screen and (max-width: 768px) {
+
+    table {
+        width: 100%;
+    }
+
+    td,
+    th {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .progress1,
+    .progress2,
+    .progress3,
+    .progress4 {
+        width: 80%;
+    }
+
+    .outer {
+        width: 80%;
+    }
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 480px) {
+
+    body {
+        padding: 8px;
+    }
+
+    table {
+        width: 100%;
+        font-size: 12px;
+    }
+
+    td,
+    th {
+        padding: 7px 4px;
+        font-size: 11px;
+    }
+
+    .inner {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .progress1,
+    .progress2,
+    .progress3,
+    .progress4 {
+        width: 100%;
+    }
+
+    .outer {
+        width: 100%;
+        display: block;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+    }
+}
+
+  

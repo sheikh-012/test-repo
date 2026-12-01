@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luminary Website</title>
+<link rel="stylesheet" href="1-taskjs.css">
+</head>
+
+<body>
+
+<header class="navbar" id="navbar">
+
+    <div class="logo">
+        <span class="dot">●</span>LUMINARY
+    </div>
+
+    <nav class="nav-menu">
+        <a href="#work">Work</a>
+        <a href="#studio">Studio</a>
+        <a href="#approach">Approach</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <nav class="buttons">
+    <a href="#contact"  class="primary">
+        Start a project
+    </a></nav>
+
+</header>
+
+<div class="hero" id="work">
+
+    <div class="tags">
+        <span>Brand Identity</span>
+        <span>Motion Design</span>
+        <span>Digital Experience</span>
+        <span>Art Direction</span>
+    </div>
+
+    <h1>
+        We<br>
+        build<br>
+        <i>legends.</i>
+    </h1>
+
+    <p>
+        A studio of 6 that punches like a team of 40.
+        We build brand systems, motion identities,
+        and digital experiences for brands that
+        want to be remembered.
+    </p>
+
+    <div class="buttons">
+        <a href="#studio" class="primary">See our work</a>
+    
+    <div class="buttons">
+        <a href="#contact" class="secondary">Get in touch ↗</a>
+        </div>
+    </div>
+
+</div>
+
+<section id="studio">
+    <h1>Our Studio</h1>
+</section>
+
+<section id="approach">
+    <h1>Our Approach</h1>
+</section>
+
+<section id="contact">
+    <h1>Contact Us</h1>
+</section>
+
+<script>
+const navbar = document.getElementById("navbar");
+
+window.addEventListener("scroll", function() {
+
+    if (window.scrollY > 50) {
+        navbar.classList.add("scrolled");
+    } else {
+        navbar.classList.remove("scrolled");
+    }
+
+});
+</script>
+</body>
+</html>

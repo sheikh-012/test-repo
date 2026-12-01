@@ -1,0 +1,1194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Typing Master Pro Edition</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto+Mono:wght@400;500&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+ --bg:#080c20;
+ --sidebar:#0c1129;
+ --card:#141b35;
+ --border:#293353;
+ --purple:#a855f7;
+ --blue:#438cff;
+ --green:#38df9b;
+ --orange:#ffad55;
+ --white:#f5f5ff;
+ --muted:#929bb8;
+}
+body{
+ background:var(--bg);
+ color:var(--white);
+ font-family:Inter,Arial,sans-serif;
+ min-height:100vh;
+ overflow-x:hidden;
+}
+button,select,textarea{font:inherit}
+button{cursor:pointer}
+.app{display:flex;min-height:100vh}
+
+/* FLOATING ALPHABETS */
+.floating{
+ position:fixed;inset:0;overflow:hidden;
+ pointer-events:none;z-index:0;
+}
+.letter{
+ position:absolute;color:#a68aff;
+ opacity:.15;font-weight:700;
+ animation:floatLetter 9s ease-in-out infinite;
+}
+@keyframes floatLetter{
+ 0%,100%{transform:translateY(0) rotate(-8deg)}
+ 50%{transform:translateY(-35px) rotate(12deg)}
+}
+
+/* SIDEBAR */
+.sidebar{
+ width:245px;position:fixed;inset:0 auto 0 0;
+ background:var(--sidebar);
+ border-right:1px solid var(--border);
+ padding:22px 18px;
+ display:flex;flex-direction:column;
+ z-index:20;
+}
+.brand{
+ display:flex;align-items:center;gap:12px;
+ padding:5px 5px 30px;
+ border-bottom:1px solid var(--border);
+}
+.brand-icon{
+ width:49px;height:49px;border-radius:13px;
+ background:linear-gradient(135deg,#a855f7,#397dff);
+ display:grid;place-items:center;
+ font-size:25px;
+ box-shadow:0 0 25px #8955ff66;
+}
+.brand h3{font-size:16px}
+.brand small{display:block;color:#b38aff;margin-top:5px}
+.menu-title{
+ font-size:10px;letter-spacing:2px;
+ color:#74809f;margin:28px 10px 13px;
+}
+.nav{display:flex;flex-direction:column;gap:8px}
+.nav button{
+ display:flex;align-items:center;gap:13px;
+ padding:14px 13px;border:0;border-radius:11px;
+ background:transparent;color:#abb5d0;
+ font-size:13px;text-align:left;
+ transition:.25s;
+}
+.nav button .ico{font-size:20px;width:23px;text-align:center}
+.nav button:hover{background:#1a2341;color:white}
+.nav button.active{
+ color:white;
+ background:linear-gradient(110deg,#5140c8,#292f68);
+ box-shadow:inset 3px 0 #58a4ff,0 5px 20px #392d8c33;
+}
+.pro-tip{
+ margin-top:auto;
+ padding:17px;
+ border-radius:14px;
+ background:linear-gradient(135deg,#211c50,#151c39);
+ border:1px solid #39366c;
+}
+.pro-tip h4{color:#c18cff;margin-bottom:9px;font-size:14px}
+.pro-tip p{font-size:11px;color:#abb5d0;line-height:1.8}
+
+/* MAIN */
+.main{
+ margin-left:245px;
+ width:calc(100% - 245px);
+ min-width:0;position:relative;z-index:1;
+}
+.topbar{
+ height:75px;padding:0 30px;
+ display:flex;align-items:center;justify-content:space-between;
+ background:#0b1025;
+ border-bottom:1px solid var(--border);
+ position:sticky;top:0;z-index:10;
+}
+.topbar h2{font-size:17px;letter-spacing:.3px}
+.user{display:flex;align-items:center;gap:12px;font-size:12px;color:#c0c9e0}
+.avatar{
+ width:39px;height:39px;border-radius:50%;
+ background:linear-gradient(135deg,#a855f7,#397dff);
+ display:grid;place-items:center;font-weight:700;
+}
+.content{padding:30px;max-width:1600px;margin:auto}
+.page{display:none;animation:showPage .3s ease}
+.page.active{display:block}
+@keyframes showPage{
+ from{opacity:0;transform:translateY(8px)}
+ to{opacity:1;transform:translateY(0)}
+}
+.hero{text-align:center;margin-bottom:26px}
+.hero h1{font-size:clamp(25px,4vw,42px);font-weight:800;margin-bottom:9px}
+.hero h1 span{
+ background:linear-gradient(90deg,#c28aff,#7967ff,#53a5ff);
+ -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p{font-size:14px;color:#a9b1ce}
+
+/* METRICS */
+.metrics{
+ display:flex;justify-content:center;
+ gap:38px;flex-wrap:wrap;margin:24px 0 29px;
+}
+.metric-wrap{text-align:center}
+.metric{
+ width:136px;height:136px;border-radius:50%;
+ display:flex;flex-direction:column;
+ align-items:center;justify-content:center;
+ background:#10172e;
+ border:2px solid var(--purple);
+ box-shadow:0 0 18px #a855f744,inset 0 0 18px #a855f714;
+}
+.metric.blue{border-color:var(--blue);box-shadow:0 0 18px #438cff44,inset 0 0 18px #438cff14}
+.metric.green{border-color:var(--green);box-shadow:0 0 18px #38df9b44,inset 0 0 18px #38df9b14}
+.metric.orange{border-color:var(--orange);box-shadow:0 0 18px #ffad5544,inset 0 0 18px #ffad5514}
+.metric .symbol{font-size:22px;margin-bottom:5px}
+.metric strong{font-size:29px;line-height:1.2}
+.metric small{font-size:12px;color:#d0d4e7}
+.metric-label{
+ display:inline-block;margin-top:9px;
+ padding:8px 17px;border-radius:25px;
+ background:#242747;border:1px solid #343b68;
+ font-size:12px;font-weight:600;
+}
+
+/* CONTROLS */
+.control-row{
+ display:flex;justify-content:center;
+ align-items:center;gap:12px;flex-wrap:wrap;
+ margin:27px 0 20px;
+}
+select{
+ color:white;background:#171f3a;
+ border:1px solid #3b456c;
+ border-radius:11px;padding:14px 16px;
+ outline:none;font-size:13px;
+}
+.btn{
+ padding:14px 23px;border:0;border-radius:11px;
+ color:white;font-weight:700;font-size:13px;
+ transition:.2s;
+}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.15)}
+.btn-primary{
+ background:linear-gradient(110deg,#9c3ff0,#397fff);
+ box-shadow:0 5px 22px #794aff55;
+}
+.btn-secondary{
+ background:#191f3c;border:1px solid #39446b;
+}
+.btn-small{padding:10px 15px;font-size:11px}
+
+/* TYPING AREA */
+.typing-panel{
+ max-width:1150px;margin:0 auto;
+}
+.passage{
+ min-height:116px;
+ padding:24px 28px;
+ border:1px solid #8061ec;
+ border-radius:15px;
+ background:#111a35;
+ box-shadow:0 0 17px #8456ff12;
+ font-family:'Roboto Mono',monospace;
+ font-size:16px;line-height:2;
+ color:#aab5d2;
+ white-space:pre-wrap;
+ overflow-wrap:anywhere;
+}
+.passage .correct{color:#48e6a0}
+.passage .wrong{color:#ff7388;background:#57263e}
+.passage .current{border-left:2px solid #c18aff}
+.input-wrap{position:relative;margin-top:15px}
+textarea{
+ width:100%;height:77px;resize:vertical;
+ background:#171f3b;color:white;
+ border:1px solid #49547c;
+ border-radius:13px;
+ outline:none;padding:22px 25px;
+ font-size:14px;
+}
+textarea:focus{
+ border-color:#a16aff;
+ box-shadow:0 0 0 3px #a16aff19;
+}
+textarea:disabled{opacity:.6}
+.keyboard-icon{
+ position:absolute;right:20px;top:22px;
+ font-size:20px;color:#8d9abb;
+ pointer-events:none;
+}
+.result{
+ display:none;margin-top:15px;
+ padding:18px;border-radius:12px;
+ background:#12392d;border:1px solid #287b59;
+ text-align:center;color:#86f3bf;
+ font-size:13px;line-height:2;
+}
+
+/* PERFORMANCE */
+.performance{
+ max-width:1150px;margin:28px auto 0;
+}
+.section-heading{
+ display:flex;justify-content:space-between;
+ align-items:center;margin-bottom:17px;
+}
+.section-heading h3{font-size:15px}
+.section-heading select{padding:9px 12px;font-size:11px}
+.chart-box{
+ background:#11182f;border:1px solid var(--border);
+ border-radius:14px;padding:17px;height:185px;
+}
+.chart-box svg{width:100%;height:100%;overflow:visible}
+.chart-line{
+ fill:none;stroke:#a36cff;stroke-width:3;
+ stroke-linecap:round;stroke-linejoin:round;
+}
+.chart-area{fill:url(#fillGradient);stroke:none}
+.chart-dot{fill:#a36cff;stroke:#42317a;stroke-width:3}
+
+/* OTHER PANELS */
+.panel{
+ background:var(--card);
+ border:1px solid var(--border);
+ border-radius:14px;padding:22px;
+}
+.panel h3{font-size:15px;margin-bottom:17px}
+.page-heading{margin-bottom:23px}
+.page-heading h1{font-size:27px;margin-bottom:8px}
+.page-heading p{font-size:12px;color:var(--muted)}
+.cards{
+ display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+ gap:14px;margin-bottom:20px;
+}
+.stat-card{
+ background:var(--card);border:1px solid var(--border);
+ border-radius:13px;padding:19px;
+}
+.stat-card small{color:var(--muted);font-size:11px}
+.stat-card strong{display:block;font-size:27px;margin:12px 0}
+.purple-text{color:#b58aff}
+.blue-text{color:#70aaff}
+.green-text{color:#47e2a0}
+.orange-text{color:#ffb66b}
+.timer-line{
+ display:flex;justify-content:space-between;align-items:center;
+ padding:16px 20px;background:#10172f;
+ border:1px solid var(--border);border-radius:12px;
+ margin:20px 0;
+}
+.timer-line strong{font-size:26px;color:#b68aff}
+.muted{color:var(--muted);font-size:11px}
+.two-column{
+ display:grid;grid-template-columns:minmax(0,1fr) 290px;
+ gap:18px;
+}
+.leader-row{
+ display:flex;align-items:center;gap:12px;
+ padding:13px 0;border-bottom:1px solid var(--border);
+}
+.rank{width:22px;color:#9aa5c3;font-size:12px}
+.player-avatar{
+ width:34px;height:34px;border-radius:50%;
+ background:#303a6a;display:grid;place-items:center;
+ font-size:12px;font-weight:700;
+}
+.player-name{flex:1;font-size:12px}
+.player-name small{display:block;color:var(--muted);margin-top:4px}
+.player-score{color:#b58aff;font-weight:700;font-size:12px}
+.mode-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.mode-card{
+ background:#111a34;border:1px solid var(--border);
+ border-radius:12px;padding:20px;
+}
+.mode-card h3{font-size:14px;margin-bottom:9px}
+.mode-card p{font-size:11px;line-height:1.7;color:var(--muted);margin-bottom:15px}
+.history-row{
+ display:flex;justify-content:space-between;gap:12px;
+ padding:14px 0;border-bottom:1px solid var(--border);
+ font-size:12px;
+}
+.history-row strong{color:#b68aff;white-space:nowrap}
+.empty{text-align:center;padding:25px;color:var(--muted);font-size:12px}
+.hidden{display:none!important}
+
+/* MOBILE */
+@media(max-width:1000px){
+ .metrics{gap:20px}
+ .two-column{grid-template-columns:1fr}
+}
+@media(max-width:720px){
+ .app{display:block}
+ .sidebar{
+  position:relative;width:100%;height:auto;
+  padding:12px;
+ }
+ .brand{padding:0 5px 10px;border:0}
+ .brand-icon{width:39px;height:39px}
+ .brand h3{font-size:13px}
+ .menu-title,.pro-tip{display:none}
+ .nav{flex-direction:row;overflow-x:auto;padding:8px 0}
+ .nav button{white-space:nowrap;padding:11px}
+ .nav button .ico{font-size:16px}
+ .main{margin:0;width:100%}
+ .topbar{height:57px;padding:0 15px}
+ .topbar h2{font-size:13px}
+ .content{padding:17px}
+ .hero h1{font-size:27px}
+ .hero p{font-size:11px}
+ .metrics{gap:12px;margin:22px 0}
+ .metric{width:105px;height:105px}
+ .metric strong{font-size:23px}
+ .metric .symbol{font-size:17px}
+ .metric-label{font-size:10px;padding:7px 12px}
+ .control-row{gap:8px}
+ .btn{padding:12px 14px;font-size:11px}
+ select{padding:12px;font-size:11px}
+ .passage{font-size:13px;padding:16px;min-height:100px}
+ textarea{padding:17px;font-size:12px}
+ .cards{grid-template-columns:repeat(2,1fr);gap:9px}
+ .stat-card{padding:14px}
+ .stat-card strong{font-size:22px}
+ .mode-grid{grid-template-columns:1fr}
+ .panel{padding:15px}
+ .page-heading h1{font-size:23px}
+ .chart-box{height:150px}
+ .history-row{font-size:10px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="floating" id="floating"></div>
+
+<div class="app">
+
+<aside class="sidebar">
+ <div class="brand">
+  <div class="brand-icon">⌨</div>
+  <div>
+   <h3>Typing Master</h3>
+   <small>Pro Edition</small>
+  </div>
+ </div>
+
+ <div class="menu-title">MAIN MENU</div>
+
+ <nav class="nav">
+  <button class="active" data-page="dashboard"><span class="ico">⌂</span>Dashboard</button>
+  <button data-page="practice"><span class="ico">⌨</span>Practice</button>
+  <button data-page="timed"><span class="ico">◴</span>Timed Challenge</button>
+  <button data-page="sentence"><span class="ico">▤</span>Sentence Mode</button>
+  <button data-page="code"><span class="ico">‹/›</span>Code Mode</button>
+  <button data-page="leaderboard"><span class="ico">♛</span>Leaderboard</button>
+ </nav>
+
+ <div class="pro-tip">
+  <h4>🚀 Pro Tip</h4>
+  <p>Practice regularly to boost your typing speed and improve your accuracy!</p>
+ </div>
+</aside>
+
+<main class="main">
+
+ <header class="topbar">
+  <h2>Typing Master Pro</h2>
+  <div class="user">Logged in <div class="avatar">U</div></div>
+ </header>
+
+ <div class="content">
+
+ <!-- DASHBOARD -->
+ <section class="page active" id="dashboard">
+  <div class="hero">
+   <h1>Test your <span>typing</span> skills</h1>
+   <p>Type fast. Type accurate. Improve your skills.</p>
+  </div>
+
+  <div class="metrics">
+   <div class="metric-wrap">
+    <div class="metric">
+     <div class="symbol">◴</div>
+     <strong id="dashTime">60</strong>
+     <small>seconds</small>
+    </div>
+    <div class="metric-label">Time</div>
+   </div>
+
+   <div class="metric-wrap">
+    <div class="metric blue">
+     <div class="symbol">ϟ</div>
+     <strong id="dashWpm">0</strong>
+     <small>words/min</small>
+    </div>
+    <div class="metric-label">WPM</div>
+   </div>
+
+   <div class="metric-wrap">
+    <div class="metric green">
+     <div class="symbol">▦</div>
+     <strong id="dashChars">0</strong>
+     <small>chars/min</small>
+    </div>
+    <div class="metric-label">Chars / Min</div>
+   </div>
+
+   <div class="metric-wrap">
+    <div class="metric orange">
+     <div class="symbol">◎</div>
+     <strong id="dashAccuracy">100%</strong>
+     <small>accuracy</small>
+    </div>
+    <div class="metric-label">Accuracy</div>
+   </div>
+  </div>
+
+  <div class="control-row">
+   <select id="dashDuration">
+    <option value="1">1 Minute</option>
+    <option value="2">2 Minutes</option>
+    <option value="5">5 Minutes</option>
+    <option value="10">10 Minutes</option>
+    <option value="15">15 Minutes</option>
+    <option value="20">20 Minutes</option>
+    <option value="25">25 Minutes</option>
+    <option value="30">30 Minutes</option>
+   </select>
+   <button class="btn btn-primary" onclick="startTest()">▶ Start Test</button>
+   <button class="btn btn-secondary" onclick="resetTest()">↻ Reset</button>
+  </div>
+
+  <div class="typing-panel">
+   <div class="passage" id="dashPassage"></div>
+   <div class="input-wrap">
+    <textarea id="dashInput" placeholder="Start typing here..." disabled></textarea>
+    <span class="keyboard-icon">⌨</span>
+   </div>
+   <div class="result" id="dashResult"></div>
+  </div>
+
+  <div class="performance">
+   <div class="section-heading">
+    <h3>▥ Your Performance Overview</h3>
+    <span class="muted">Last 10 tests</span>
+   </div>
+   <div class="chart-box">
+    <svg viewBox="0 0 600 150" preserveAspectRatio="none">
+     <defs>
+      <linearGradient id="fillGradient" x1="0" y1="0" x2="0" y2="1">
+       <stop offset="0%" stop-color="#9b5cff" stop-opacity=".35"/>
+       <stop offset="100%" stop-color="#9b5cff" stop-opacity="0"/>
+      </linearGradient>
+     </defs>
+     <path class="chart-area" id="chartArea" d="M0 140 L600 140 Z"/>
+     <path class="chart-line" id="chartLine" d="M0 140 L600 140"/>
+     <g id="chartDots"></g>
+    </svg>
+   </div>
+  </div>
+ </section>
+
+ <!-- PRACTICE -->
+ <section class="page" id="practice">
+  <div class="page-heading">
+   <h1>⌨ Practice Mode</h1>
+   <p>Improve your typing skills without a time limit.</p>
+  </div>
+
+  <div class="cards">
+   <div class="stat-card"><small>WPM</small><strong class="purple-text" id="pWpm">0</strong></div>
+   <div class="stat-card"><small>CHARS / MIN</small><strong class="blue-text" id="pChars">0</strong></div>
+   <div class="stat-card"><small>ACCURACY</small><strong class="green-text" id="pAccuracy">100%</strong></div>
+   <div class="stat-card"><small>TIME</small><strong class="orange-text" id="pTime">00:00</strong></div>
+  </div>
+
+  <div class="panel">
+   <div class="section-heading">
+    <h3>Free Typing Practice</h3>
+    <button class="btn btn-secondary btn-small" onclick="newPractice()">New Paragraph ↻</button>
+   </div>
+   <div class="passage" id="pPassage"></div>
+   <div class="input-wrap">
+    <textarea id="pInput" placeholder="Start your practice here..."></textarea>
+   </div>
+  </div>
+ </section>
+
+ <!-- TIMED CHALLENGE -->
+ <section class="page" id="timed">
+  <div class="page-heading">
+   <h1>◴ Timed Challenge</h1>
+   <p>Choose your time and challenge your typing speed.</p>
+  </div>
+
+  <div class="panel">
+   <div class="section-heading">
+    <h3>Select Test Duration</h3>
+    <select id="timedDuration">
+     <option value="1">1 Minute</option>
+     <option value="2">2 Minutes</option>
+     <option value="5">5 Minutes</option>
+     <option value="10">10 Minutes</option>
+     <option value="15">15 Minutes</option>
+     <option value="20">20 Minutes</option>
+     <option value="25">25 Minutes</option>
+     <option value="30">30 Minutes</option>
+    </select>
+   </div>
+
+   <div class="control-row">
+    <button class="btn btn-primary" onclick="startTest()">▶ Start Challenge</button>
+    <button class="btn btn-secondary" onclick="resetTest()">↻ Reset</button>
+   </div>
+
+   <div class="timer-line">
+    <div><span class="muted">TIME REMAINING</span><br><strong id="timedTime">01:00</strong></div>
+    <span class="muted" id="timedStatus">Ready to start</span>
+   </div>
+
+   <div class="cards">
+    <div class="stat-card"><small>WPM</small><strong class="purple-text" id="tWpm">0</strong></div>
+    <div class="stat-card"><small>CHARS / MIN</small><strong class="blue-text" id="tChars">0</strong></div>
+    <div class="stat-card"><small>ACCURACY</small><strong class="green-text" id="tAccuracy">100%</strong></div>
+    <div class="stat-card"><small>CORRECT CHARS</small><strong class="orange-text" id="tCorrect">0</strong></div>
+   </div>
+
+   <div class="passage" id="tPassage"></div>
+   <div class="input-wrap">
+    <textarea id="tInput" placeholder="Start the challenge first..." disabled></textarea>
+   </div>
+   <div class="result" id="tResult"></div>
+  </div>
+ </section>
+
+ <!-- SENTENCE MODE -->
+ <section class="page" id="sentence">
+  <div class="page-heading">
+   <h1>▤ Sentence Mode</h1>
+   <p>Practice complete sentences and improve your accuracy.</p>
+  </div>
+
+  <div class="cards">
+   <div class="stat-card"><small>WPM</small><strong class="purple-text" id="sWpm">0</strong></div>
+   <div class="stat-card"><small>ACCURACY</small><strong class="green-text" id="sAccuracy">100%</strong></div>
+   <div class="stat-card"><small>CHARACTERS</small><strong class="blue-text" id="sChars">0</strong></div>
+   <div class="stat-card"><small>TIME</small><strong class="orange-text" id="sTime">0s</strong></div>
+  </div>
+
+  <div class="panel">
+   <div class="section-heading">
+    <h3>Sentence Practice</h3>
+    <button class="btn btn-secondary btn-small" onclick="newSentence()">Next Sentence ↻</button>
+   </div>
+   <div class="passage" id="sPassage"></div>
+   <div class="input-wrap">
+    <textarea id="sInput" placeholder="Type the sentence shown above..."></textarea>
+   </div>
+   <div class="result" id="sResult"></div>
+  </div>
+ </section>
+
+ <!-- CODE MODE -->
+ <section class="page" id="code">
+  <div class="page-heading">
+   <h1>‹/› Code Mode</h1>
+   <p>Improve your programming code typing skills.</p>
+  </div>
+
+  <div class="cards">
+   <div class="stat-card"><small>WPM</small><strong class="purple-text" id="cWpm">0</strong></div>
+   <div class="stat-card"><small>ACCURACY</small><strong class="green-text" id="cAccuracy">100%</strong></div>
+   <div class="stat-card"><small>CHARACTERS</small><strong class="blue-text" id="cChars">0</strong></div>
+   <div class="stat-card"><small>TIME</small><strong class="orange-text" id="cTime">0s</strong></div>
+  </div>
+
+  <div class="panel">
+   <div class="section-heading">
+    <h3>Programming Practice</h3>
+    <select id="codeLanguage" onchange="newCode()">
+     <option>HTML</option>
+     <option>CSS</option>
+     <option>JavaScript</option>
+    </select>
+   </div>
+   <div class="passage" id="cPassage"></div>
+   <div class="input-wrap">
+    <textarea id="cInput" placeholder="Type the code here..." spellcheck="false"></textarea>
+   </div>
+   <div class="result" id="cResult"></div>
+   <p class="muted" style="margin-top:12px">Practice typing code. This mode checks typing accuracy and does not execute code.</p>
+  </div>
+ </section>
+
+ <!-- LEADERBOARD -->
+ <section class="page" id="leaderboard">
+  <div class="page-heading">
+   <h1>♛ Leaderboard</h1>
+   <p>Check your best typing scores and test history.</p>
+  </div>
+
+  <div class="cards">
+   <div class="stat-card"><small>PERSONAL BEST</small><strong class="purple-text" id="lBest">0</strong></div>
+   <div class="stat-card"><small>TOTAL TESTS</small><strong class="blue-text" id="lTests">0</strong></div>
+   <div class="stat-card"><small>BEST ACCURACY</small><strong class="green-text" id="lAccuracy">0%</strong></div>
+   <div class="stat-card"><small>YOUR RANK</small><strong class="orange-text" id="lRank">—</strong></div>
+  </div>
+
+  <div class="panel">
+   <h3>🏆 Top Typing Players</h3>
+   <div id="leaders"></div>
+  </div>
+
+  <div class="panel" style="margin-top:18px">
+   <div class="section-heading">
+    <h3>Your Test History</h3>
+    <button class="btn btn-secondary btn-small" onclick="clearHistory()">Clear History</button>
+   </div>
+   <div id="history"></div>
+  </div>
+ </section>
+
+ </div>
+</main>
+</div>
+
+<script>
+// TEXT LIBRARY
+const paragraphs=[
+"Technology is changing the world and creating new opportunities for everyone. Learning new skills helps people become more confident and successful. Practice every day and discover what you can achieve.",
+"Success requires patience, dedication and regular practice. Every small step brings you closer to your goals. Keep learning, stay focused and never stop improving your skills.",
+"Web development is a creative process. HTML creates structure, CSS adds beautiful designs and JavaScript makes websites interactive. Together they create amazing digital experiences.",
+"Every morning gives us another opportunity to learn something new. Good habits and consistent effort can make a big difference in our personal and professional lives.",
+"Typing speed improves with practice. Focus on accuracy first and gradually develop your speed through daily exercises. Consistency is the key to improvement.",
+"Creative thinking allows people to discover new ideas and solve problems. Explore different possibilities and use your knowledge to create something meaningful.",
+"The internet connects people from different parts of the world. It provides information, communication and opportunities for learning, creativity and business.",
+"Good design makes websites easier to use. A clean layout, readable text and beautiful colors create a better experience for every visitor.",
+"JavaScript makes web pages interactive and dynamic. Developers use it to create buttons, animations, forms, games and useful website features.",
+"Time management helps people stay organized and complete their important tasks. Focus on your goals and use your time wisely every day."
+];
+
+const sentences=[
+"Practice makes progress every single day.",
+"Technology creates opportunities for everyone.",
+"Always focus on accuracy before speed.",
+"Learning JavaScript is an exciting journey.",
+"Creative ideas can change the world.",
+"Build something useful with your skills.",
+"Consistency is the key to success.",
+"Every new challenge teaches us something.",
+"Good design makes websites easier to use.",
+"Never stop learning and improving yourself.",
+"Your future is created by what you do today.",
+"Small improvements lead to great results."
+];
+
+const codeSamples={
+ HTML:[
+`<!DOCTYPE html>
+<html>
+<head>
+  <title>My Website</title>
+</head>
+<body>
+  <h1>Hello World</h1>
+  <p>Welcome to my website.</p>
+</body>
+</html>`,
+`<div class="container">
+  <h1>Welcome</h1>
+  <p>Learn web development.</p>
+  <button>Get Started</button>
+</div>`
+ ],
+ CSS:[
+`body {
+  background: #101020;
+  color: white;
+  font-family: Arial;
+}
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}`,
+`.card {
+  background: #202040;
+  border-radius: 12px;
+  padding: 20px;
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}`
+ ],
+ JavaScript:[
+`const name = "Typing Master";
+
+function showMessage() {
+  console.log("Welcome " + name);
+}
+
+showMessage();`,
+`const numbers = [10, 20, 30];
+
+numbers.forEach(function(number) {
+  console.log(number);
+});`
+ ]
+};
+
+// RANDOM FLOATING LETTERS
+"ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("").forEach((letter,i)=>{
+ const el=document.createElement("span");
+ el.className="letter";
+ el.textContent=letter;
+ el.style.left=Math.random()*98+"%";
+ el.style.top=Math.random()*95+"%";
+ el.style.fontSize=(17+Math.random()*23)+"px";
+ el.style.animationDuration=(6+Math.random()*8)+"s";
+ el.style.animationDelay=(-Math.random()*8)+"s";
+ $("floating").appendChild(el);
+});
+
+function $(id){return document.getElementById(id)}
+function random(arr){return arr[Math.floor(Math.random()*arr.length)]}
+
+// PAGE NAVIGATION
+let currentPage="dashboard";
+document.querySelectorAll(".nav button").forEach(btn=>{
+ btn.addEventListener("click",()=>showPage(btn.dataset.page));
+});
+
+function showPage(page){
+ stopTimer();
+ currentPage=page;
+ document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+ $(page).classList.add("active");
+ document.querySelectorAll(".nav button").forEach(b=>{
+  b.classList.toggle("active",b.dataset.page===page);
+ });
+ if(page==="dashboard")setupMain();
+ if(page==="timed")setupMain();
+ if(page==="practice")newPractice();
+ if(page==="sentence")newSentence();
+ if(page==="code")newCode();
+ if(page==="leaderboard")renderLeaderboard();
+}
+
+// PASSAGE RENDERER
+function drawPassage(element,text){
+ element.innerHTML="";
+ [...text].forEach((char,i)=>{
+  const span=document.createElement("span");
+  span.textContent=char;
+  element.appendChild(span);
+ });
+}
+
+function colorPassage(element,input,text){
+ [...element.children].forEach((span,i)=>{
+  span.className="";
+  if(i<input.length){
+   span.className=input[i]===text[i]?"correct":"wrong";
+  }
+  if(i===input.length)span.classList.add("current");
+ });
+}
+
+// MAIN TEST VARIABLES
+let testText="";
+let testStarted=false;
+let testFinished=false;
+let testStartTime=0;
+let testRemaining=60;
+let testDuration=60;
+let timerInterval=null;
+let testInput=null;
+let testPassage=null;
+let testResult=null;
+let savedThisTest=false;
+let stats={wpm:0,chars:0,accuracy:100,correct:0};
+
+function setupMain(){
+ stopTimer();
+ testText=random(paragraphs);
+ testStarted=false;
+ testFinished=false;
+ savedThisTest=false;
+ testStartTime=0;
+ testDuration=currentPage==="timed"
+  ? Number($("timedDuration").value)*60
+  : Number($("dashDuration").value)*60;
+ testRemaining=testDuration;
+
+ if(currentPage==="timed"){
+  testInput=$("tInput");
+  testPassage=$("tPassage");
+  testResult=$("tResult");
+  $("tInput").value="";
+  $("tInput").disabled=true;
+  $("tResult").style.display="none";
+  $("timedStatus").textContent="Ready to start";
+  updateTimeDisplay();
+ }else{
+  testInput=$("dashInput");
+  testPassage=$("dashPassage");
+  testResult=$("dashResult");
+  $("dashInput").value="";
+  $("dashInput").disabled=true;
+  $("dashResult").style.display="none";
+  updateTimeDisplay();
+ }
+ drawPassage(testPassage,testText);
+ stats={wpm:0,chars:0,accuracy:100,correct:0};
+ updateStats();
+}
+
+function startTest(){
+ stopTimer();
+ testText=random(paragraphs);
+ testStarted=false;
+ testFinished=false;
+ savedThisTest=false;
+ testStartTime=0;
+ testDuration=currentPage==="timed"
+  ? Number($("timedDuration").value)*60
+  : Number($("dashDuration").value)*60;
+ testRemaining=testDuration;
+
+ if(currentPage==="timed"){
+  testInput=$("tInput");
+  testPassage=$("tPassage");
+  testResult=$("tResult");
+ }else{
+  testInput=$("dashInput");
+  testPassage=$("dashPassage");
+  testResult=$("dashResult");
+ }
+ testInput.value="";
+ testInput.disabled=false;
+ testResult.style.display="none";
+ drawPassage(testPassage,testText);
+ stats={wpm:0,chars:0,accuracy:100,correct:0};
+ updateStats();
+ updateTimeDisplay();
+ testInput.focus();
+}
+
+function resetTest(){
+ setupMain();
+}
+
+function stopTimer(){
+ clearInterval(timerInterval);
+ timerInterval=null;
+ testStarted=false;
+}
+
+function startClock(){
+ if(testStarted||testFinished)return;
+ testStarted=true;
+ testStartTime=Date.now();
+
+ if(currentPage==="timed")$("timedStatus").textContent="Test running";
+ timerInterval=setInterval(()=>{
+  testRemaining--;
+  updateTimeDisplay();
+  calculateMainStats();
+  if(testRemaining<=0)finishTest();
+ },1000);
+}
+
+function updateTimeDisplay(){
+ const min=Math.floor(testRemaining/60);
+ const sec=testRemaining%60;
+ const clock=String(min).padStart(2,"0")+":"+String(sec).padStart(2,"0");
+
+ if(currentPage==="timed"){
+  $("timedTime").textContent=clock;
+ }else{
+  $("dashTime").textContent=testRemaining;
+ }
+}
+
+function calculateStats(input,text,start){
+ let correct=0;
+ for(let i=0;i<input.length;i++){
+  if(input[i]===text[i])correct++;
+ }
+ const elapsed=start?Math.max((Date.now()-start)/1000,1):1;
+ const minutes=elapsed/60;
+ return {
+  correct,
+  wpm:Math.round(correct/5/minutes),
+  chars:Math.round(correct/minutes),
+  accuracy:input.length?Math.round(correct/input.length*100):100
+ };
+}
+
+function calculateMainStats(){
+ if(!testInput)return;
+ stats=calculateStats(testInput.value,testText,testStartTime);
+ updateStats();
+ colorPassage(testPassage,testInput.value,testText);
+}
+
+function updateStats(){
+ if(currentPage==="timed"){
+  $("tWpm").textContent=stats.wpm;
+  $("tChars").textContent=stats.chars;
+  $("tAccuracy").textContent=stats.accuracy+"%";
+  $("tCorrect").textContent=stats.correct;
+ }else{
+  $("dashWpm").textContent=stats.wpm;
+  $("dashChars").textContent=stats.chars;
+  $("dashAccuracy").textContent=stats.accuracy+"%";
+ }
+}
+
+function finishTest(){
+ if(testFinished)return;
+ testFinished=true;
+ clearInterval(timerInterval);
+ timerInterval=null;
+ testInput.disabled=true;
+ calculateMainStats();
+ saveTest();
+
+ testResult.style.display="block";
+ testResult.innerHTML=
+ `<h3>🎉 Test Completed!</h3>
+ <div>${stats.wpm} WPM &nbsp; | &nbsp; ${stats.chars} Chars/Min &nbsp; | &nbsp; ${stats.accuracy}% Accuracy</div>`;
+ if(currentPage==="timed")$("timedStatus").textContent="Completed";
+}
+
+function saveTest(){
+ if(savedThisTest||!testStartTime)return;
+ savedThisTest=true;
+ history.unshift({
+  wpm:stats.wpm,
+  accuracy:stats.accuracy,
+  chars:stats.chars,
+  date:new Date().toLocaleString(),
+  mode:currentPage
+ });
+ history=history.slice(0,50);
+ if(stats.wpm>best)best=stats.wpm;
+ saveData();
+ renderDashboard();
+}
+
+function attachTestInput(id){
+ $(id).addEventListener("input",()=>{
+  if($(id)!==testInput||testFinished)return;
+  if(!testStarted&&testInput.value.length)startClock();
+  calculateMainStats();
+  if(testInput.value.length>=testText.length)finishTest();
+ });
+}
+attachTestInput("dashInput");
+attachTestInput("tInput");
+
+// FREE PRACTICE
+let pText="",pStart=0,pInterval=null;
+function newPractice(){
+ clearInterval(pInterval);
+ pText=random(paragraphs);
+ pStart=0;
+ $("pInput").disabled=false;
+ $("pInput").value="";
+ $("pPassage").innerHTML="";
+ drawPassage($("pPassage"),pText);
+ $("pWpm").textContent=0;
+ $("pChars").textContent=0;
+ $("pAccuracy").textContent="100%";
+ $("pTime").textContent="00:00";
+}
+$("pInput").addEventListener("input",()=>{
+ const value=$("pInput").value;
+ if(value.length&&!pStart){
+  pStart=Date.now();
+  pInterval=setInterval(()=>{
+   const sec=Math.floor((Date.now()-pStart)/1000);
+   $("pTime").textContent=String(Math.floor(sec/60)).padStart(2,"0")+":"+String(sec%60).padStart(2,"0");
+  },1000);
+ }
+ const s=calculateStats(value,pText,pStart);
+ $("pWpm").textContent=s.wpm;
+ $("pChars").textContent=s.chars;
+ $("pAccuracy").textContent=s.accuracy+"%";
+ colorPassage($("pPassage"),value,pText);
+ if(value.length>=pText.length){
+  clearInterval(pInterval);
+  $("pInput").disabled=true;
+ }
+});
+
+// SENTENCE MODE
+let sText="",sStart=0;
+function newSentence(){
+ sText=random(sentences);
+ sStart=0;
+ $("sInput").disabled=false;
+ $("sInput").value="";
+ drawPassage($("sPassage"),sText);
+ $("sWpm").textContent=0;
+ $("sAccuracy").textContent="100%";
+ $("sChars").textContent=0;
+ $("sTime").textContent="0s";
+ $("sResult").style.display="none";
+}
+$("sInput").addEventListener("input",()=>{
+ const value=$("sInput").value;
+ if(value.length&&!sStart)sStart=Date.now();
+ const s=calculateStats(value,sText,sStart);
+ const sec=sStart?Math.floor((Date.now()-sStart)/1000):0;
+ $("sWpm").textContent=s.wpm;
+ $("sAccuracy").textContent=s.accuracy+"%";
+ $("sChars").textContent=value.length;
+ $("sTime").textContent=sec+"s";
+ colorPassage($("sPassage"),value,sText);
+ if(value.length>=sText.length){
+  $("sInput").disabled=true;
+  $("sResult").style.display="block";
+  $("sResult").innerHTML=`Sentence completed!<br>${s.wpm} WPM · ${s.accuracy}% Accuracy`;
+ }
+});
+
+// CODE MODE
+let cText="",cStart=0;
+function newCode(){
+ const language=$("codeLanguage").value;
+ cText=random(codeSamples[language]);
+ cStart=0;
+ $("cInput").disabled=false;
+ $("cInput").value="";
+ drawPassage($("cPassage"),cText);
+ $("cWpm").textContent=0;
+ $("cAccuracy").textContent="100%";
+ $("cChars").textContent=0;
+ $("cTime").textContent="0s";
+ $("cResult").style.display="none";
+}
+$("cInput").addEventListener("input",()=>{
+ const value=$("cInput").value;
+ if(value.length&&!cStart)cStart=Date.now();
+ const s=calculateStats(value,cText,cStart);
+ const sec=cStart?Math.floor((Date.now()-cStart)/1000):0;
+ $("cWpm").textContent=s.wpm;
+ $("cAccuracy").textContent=s.accuracy+"%";
+ $("cChars").textContent=value.length;
+ $("cTime").textContent=sec+"s";
+ colorPassage($("cPassage"),value,cText);
+ if(value.length>=cText.length){
+  $("cInput").disabled=true;
+  $("cResult").style.display="block";
+  $("cResult").innerHTML=`Code typing completed!<br>${s.wpm} WPM · ${s.accuracy}% Accuracy`;
+ }
+});
+
+// LOCAL STORAGE
+let history=JSON.parse(localStorage.getItem("typingHistory")||"[]");
+let best=Number(localStorage.getItem("typingBest")||0);
+
+function saveData(){
+ localStorage.setItem("typingHistory",JSON.stringify(history));
+ localStorage.setItem("typingBest",String(best));
+}
+
+// PERFORMANCE GRAPH
+function drawChart(){
+ const values=history.slice(0,10).reverse().map(x=>x.wpm);
+ if(values.length<2){
+  $("chartLine").setAttribute("d","M0 140 L600 140");
+  $("chartArea").setAttribute("d","M0 140 L600 140 Z");
+  $("chartDots").innerHTML="";
+  return;
+ }
+ const max=Math.max(...values,10);
+ const points=values.map((v,i)=>{
+  const x=i*600/(values.length-1);
+  const y=140-(v/max)*110;
+  return {x,y};
+ });
+ const path="M"+points.map(p=>p.x+","+p.y).join(" L");
+ $("chartLine").setAttribute("d",path);
+ $("chartArea").setAttribute("d",path+" L600 150 L0 150 Z");
+ $("chartDots").innerHTML=points.map(p=>
+  `<circle class="chart-dot" cx="${p.x}" cy="${p.y}" r="5"/>`
+ ).join("");
+}
+
+// LEADERBOARD
+const demoPlayers=[
+ {name:"Alex",wpm:98,initial:"A"},
+ {name:"Jordan",wpm:85,initial:"J"},
+ {name:"Sam",wpm:76,initial:"S"},
+ {name:"Morgan",wpm:65,initial:"M"}
+];
+
+function renderDashboard(){
+ drawChart();
+}
+function renderLeaderboard(){
+ const players=[...demoPlayers,{name:"You",wpm:best,initial:"U"}]
+  .sort((a,b)=>b.wpm-a.wpm);
+ const rank=players.findIndex(p=>p.name==="You")+1;
+
+ $("lBest").textContent=best;
+ $("lTests").textContent=history.length;
+ $("lAccuracy").textContent=history.length
+  ?Math.max(...history.map(x=>x.accuracy))+"%":"0%";
+ $("lRank").textContent=best?"#"+rank:"—";
+
+ $("leaders").innerHTML=players.map((p,i)=>`
+  <div class="leader-row">
+   <span class="rank">${i+1}</span>
+   <div class="player-avatar">${p.initial}</div>
+   <div class="player-name">${p.name}
+    <small>${p.name==="You"?"Your personal score":"Typing player"}</small>
+   </div>
+   <span class="player-score">${p.wpm} WPM</span>
+  </div>
+ `).join("");
+
+ $("history").innerHTML=history.length
+ ?history.map(item=>`
+  <div class="history-row">
+   <span>${item.mode} · ${item.date}</span>
+   <strong>${item.wpm} WPM · ${item.accuracy}%</strong>
+  </div>
+ `).join("")
+ :'<div class="empty">No tests completed yet. Start typing to see your history.</div>';
+}
+
+function clearHistory(){
+ if(confirm("Are you sure you want to clear your typing history?")){
+  history=[];
+  best=0;
+  saveData();
+  renderLeaderboard();
+  renderDashboard();
+  $("dashWpm").textContent=0;
+  $("dashChars").textContent=0;
+  $("dashAccuracy").textContent="100%";
+ }
+}
+
+// INITIAL SETUP
+setupMain();
+renderDashboard();
+</script>
+</body>
+</html>

@@ -1,0 +1,1406 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amazon</title>
+    <link rel="icon" href="assets/images/logo.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="amazonstyle.css" />
+  </head>
+  <body>
+    <header>
+      <!-- ================= Navbar================= -->
+      <div class="navbar">
+        <div class="navlogo border">
+          <div class="logo"></div>
+        </div>
+        <div class="nav-address border">
+          <p class="add-first">Deliver to</p>
+          <div class="add-icon">
+            <i class="fa-solid fa-location-dot icon"></i>
+            <p class="add-second"><strong>Pakistan</strong></p>
+          </div>
+        </div>
+        <div class="search nav-search">
+          <select class="search-select">
+            <option value="All">All</option>
+            <option value="Fitness">Fitness</option>
+            <option value="Accessories">Accessories</option>
+            <option value="Phones">Phones</option>
+          </select>
+          <input placeholder="Search Amazon" class="search-input" />
+          <div class="search-icon">
+            <button type="submit">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </div>
+        </div>
+        <div class="flag border-flag">
+          <span class="flag-icon"></span>
+          <span class="first-icon">EN</span>
+          <span class="arrow"><i class="fa-solid fa-caret-down"></i></span>
+        </div>
+        <div class="nav-sign border-1">
+          <a href="http://127.0.0.1:5500/amazonsign.html" target="_blank">
+            <p><span>Hello sign in</span></p>
+            <p class="nav-second">Account and Lists</p></a
+          >
+        </div>
+        <div class="nav-return border-1">
+          <a
+            href="https://www.amazon.com/gp/css/order-history?ref_=nav_orders_first"
+            target="_blank"
+          >
+            <p><span>Return</span></p>
+            <p class="nav-second">& Order</p></a
+          >
+        </div>
+        <div class="five-icon border">
+          <i class="fa-solid fa-cart-shopping"></i>
+        </div>
+      </div>
+      <!-- =================panel-bar================= -->
+      <div class="panel-bar">
+        <a class="panel-border" href="javascript: void(0)">
+          <i class="fa-solid fa-bars-staggered"></i>ALL</a
+        >
+        <a
+          class="panel-border"
+          href="https://www.amazon.com/Amazon-Video/b/?ie=UTF8&node=2858778011&ref_=nav_cs_prime_video"
+          >Prime Video</a
+        >
+        <a
+          class="panel-border"
+          href="https://www.amazon.com/coupons?ref_=nav_cs_coupons"
+          >Coupon</a
+        >
+        <a
+          class="panel-border"
+          href="https://www.amazon.com/gp/help/customer/display.html?nodeId=508510&ref_=nav_cs_customerservice"
+          >Customer Service</a
+        >
+        <a
+          class="panel-border"
+          href="https://www.amazon.com/gp/goldbox?ref_=nav_cs_gb"
+          >Today's Deal</a
+        >
+        <a
+          class="panel-border"
+          href="https://www.amazon.com/gp/browse.html?node=16115931011&ref_=nav_cs_registry"
+          >Registry</a
+        >
+        <a
+          class="panel-border"
+          href="https://www.amazon.com/gift-cards/b/?ie=UTF8&node=2238192011&ref_=nav_cs_gc"
+          >Gift card</a
+        >
+        <a
+          class="panel-border"
+          href="https://www.amazon.com/b/?_encoding=UTF8&ld=AZUSSOA-sell&node=12766669011&ref_=nav_cs_sell"
+          >Sell</a
+        >
+      </div>
+
+      <!-- =================Card================= -->
+
+      <video class="bg-video" autoplay muted loop playsinline>
+        <source src="assets/images/bg mp4.mp4" type="video/mp4" />
+      </video>
+
+      <div class="slider">
+        <button class="arrow-img left" onclick="movecards(-1)">&#10094;</button>
+
+        <div class="cards" id="cards">
+          <div class="card card1">
+            <h1>SHOP KITCHEN MUST-HAVE</h1>
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=kitchen%20appliances&pd_rd_w=TEid2&content-id=amzn1.sym.cdf8fb5e-177e-4368-bc95-7557f8d45baa&pf_rd_p=cdf8fb5e-177e-4368-bc95-7557f8d45baa&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=HMP0E&pd_rd_r=8db00cc1-9b5b-48a9-a318-85021f403783&ref_=pd_hp_d_r_atf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/kitchen.webp" alt="Kitchen"
+            /></a>
+          </div>
+
+          <div class="card card2">
+            <h1>SHOP ALL THINGS BEAUTY</h1>
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=beauty&pd_rd_w=Puzzi&content-id=amzn1.sym.56d10b2b-d2c6-4e80-902e-2dc7a11e218d&pf_rd_p=56d10b2b-d2c6-4e80-902e-2dc7a11e218d&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=HMP0E&pd_rd_r=8db00cc1-9b5b-48a9-a318-85021f403783&ref_=pd_hp_d_r_atf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/makeup.jpg" alt="Beauty"
+            /></a>
+          </div>
+
+          <div class="card card3">
+            <h1>START LOOKING SHARP</h1>
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=fashion%20clothing&pd_rd_w=Y0ClS&content-id=amzn1.sym.8d76d45e-337c-4c9e-b68f-9db0a3be5fa0&pf_rd_p=8d76d45e-337c-4c9e-b68f-9db0a3be5fa0&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=HMP0E&pd_rd_r=8db00cc1-9b5b-48a9-a318-85021f403783&ref_=pd_hp_d_r_atf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/clothes.jpg" alt="Clothes" />
+            </a>
+          </div>
+
+          <div class="card card4">
+            <h1>TOYS FOR LITTLE ONE'S</h1>
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=toys&pd_rd_w=qFcV4&content-id=amzn1.sym.8b52b913-ce78-41cf-ae72-7f73aa57759f&pf_rd_p=8b52b913-ce78-41cf-ae72-7f73aa57759f&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=HMP0E&pd_rd_r=8db00cc1-9b5b-48a9-a318-85021f403783&ref_=pd_hp_d_r_atf_unk"
+              target="blank"
+            >
+              <img src="assets/images/toy.png" alt="Toys"
+            /></a>
+          </div>
+
+          <div class="card card5">
+            <h1>LEVEL UP YOUR PC HERE</h1>
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=pc&pd_rd_w=D0Xvm&content-id=amzn1.sym.13a0f6ed-f664-46bf-b0b3-347680dd2799&pf_rd_p=13a0f6ed-f664-46bf-b0b3-347680dd2799&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=HMP0E&pd_rd_r=8db00cc1-9b5b-48a9-a318-85021f403783&ref_=pd_hp_d_r_atf_unk"
+              target="blank"
+            >
+              <img src="assets/images/laptop.jpg" alt="Laptop"
+            /></a>
+          </div>
+        </div>
+
+        <button class="arrow-img right" onclick="movecards(1)">&#10095;</button>
+      </div>
+    </header>
+    <script>
+      function movecards(direction) {
+        const cards = document.getElementById("cards");
+        cards.scrollBy({
+          left: direction * 300,
+          behavior: "smooth",
+        });
+      }
+    </script>
+    <!-- =================container================= -->
+    <div class="container">
+      <div class="product-card">
+        <div class="heading">
+          <a
+            href=" https://www.amazon.com/s/?_encoding=UTF8&k=Best%20sellers%20in%20electronics&pd_rd_w=K5JP2&content-id=amzn1.sym.a64ac9fc-2717-4051-ae96-b2a9a2a6b039&pf_rd_p=a64ac9fc-2717-4051-ae96-b2a9a2a6b039&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+            ><h2>LEVEL UP TECH</h2></a
+          >
+          <a
+            href=" https://www.amazon.com/s/?_encoding=UTF8&k=Best%20sellers%20in%20electronics&pd_rd_w=K5JP2&content-id=amzn1.sym.a64ac9fc-2717-4051-ae96-b2a9a2a6b039&pf_rd_p=a64ac9fc-2717-4051-ae96-b2a9a2a6b039&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+            ><button class="arrow-h" onclick="changeCard(this)">
+              <i class="fa-solid fa-angle-right"></i></button
+          ></a>
+        </div>
+        <div class="products">
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=headphones&pd_rd_w=K5JP2&content-id=amzn1.sym.a64ac9fc-2717-4051-ae96-b2a9a2a6b039&pf_rd_p=a64ac9fc-2717-4051-ae96-b2a9a2a6b039&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/phone.jpg" alt="Headphones"
+            /></a>
+            <p><strong>Headphones</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=electronics%20tablets&pd_rd_w=K5JP2&content-id=amzn1.sym.a64ac9fc-2717-4051-ae96-b2a9a2a6b039&pf_rd_p=a64ac9fc-2717-4051-ae96-b2a9a2a6b039&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/table.jpg" alt="Tablets"
+            /></a>
+            <p><strong>Tablets</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=gaming%20equipment&pd_rd_w=K5JP2&content-id=amzn1.sym.a64ac9fc-2717-4051-ae96-b2a9a2a6b039&pf_rd_p=a64ac9fc-2717-4051-ae96-b2a9a2a6b039&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/game.jpg" alt="Gaming"
+            /></a>
+            <p><strong>Gaming</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=speakers&pd_rd_w=K5JP2&content-id=amzn1.sym.a64ac9fc-2717-4051-ae96-b2a9a2a6b039&pf_rd_p=a64ac9fc-2717-4051-ae96-b2a9a2a6b039&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/speaker.jpg" alt="Speakers" />
+            </a>
+            <p><strong>Speakers</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="heading">
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=computers%20and%20accessories&pd_rd_w=7Xl8n&content-id=amzn1.sym.2ed5cb2d-6276-4908-8487-054be25673ca&pf_rd_p=2ed5cb2d-6276-4908-8487-054be25673ca&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+          >
+            <h2>BUILD YOUR DREAM</h2></a
+          >
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=computers%20and%20accessories&pd_rd_w=7Xl8n&content-id=amzn1.sym.2ed5cb2d-6276-4908-8487-054be25673ca&pf_rd_p=2ed5cb2d-6276-4908-8487-054be25673ca&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+            ><button class="arrow-h" onclick="changeCard(this)">
+              <i class="fa-solid fa-angle-right"></i></button
+          ></a>
+        </div>
+        <div class="products">
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=desktop%20computers&pd_rd_w=7Xl8n&content-id=amzn1.sym.2ed5cb2d-6276-4908-8487-054be25673ca&pf_rd_p=2ed5cb2d-6276-4908-8487-054be25673ca&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/desktop.jpg" alt="Desktops"
+            /></a>
+            <p><strong>Desktops</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=laptops&pd_rd_w=7Xl8n&content-id=amzn1.sym.2ed5cb2d-6276-4908-8487-054be25673ca&pf_rd_p=2ed5cb2d-6276-4908-8487-054be25673ca&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/laptop 1.jpg" alt="Laptops"
+            /></a>
+            <p><strong>Laptops</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=external%20hard%20drives&pd_rd_w=7Xl8n&content-id=amzn1.sym.2ed5cb2d-6276-4908-8487-054be25673ca&pf_rd_p=2ed5cb2d-6276-4908-8487-054be25673ca&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/hard drive.jpg" alt="Hard Drives"
+            /></a>
+            <p><strong>Hard Drives</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=computer%20accessories&pd_rd_w=7Xl8n&content-id=amzn1.sym.2ed5cb2d-6276-4908-8487-054be25673ca&pf_rd_p=2ed5cb2d-6276-4908-8487-054be25673ca&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/pc accessoires.jpg" alt="PC Accessories"
+            /></a>
+            <p><strong>PC Accessories</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="heading">
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=Best%20sellers%20in%20fitness&pd_rd_w=S3UNl&content-id=amzn1.sym.c9aac128-0f53-4ef3-9966-f21ec6e54087&pf_rd_p=c9aac128-0f53-4ef3-9966-f21ec6e54087&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+          >
+            <h2>GEAR UP TO GET FIT</h2></a
+          >
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=Best%20sellers%20in%20fitness&pd_rd_w=S3UNl&content-id=amzn1.sym.c9aac128-0f53-4ef3-9966-f21ec6e54087&pf_rd_p=c9aac128-0f53-4ef3-9966-f21ec6e54087&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+          >
+            <button class="arrow-h" onclick="changeCard(this)">
+              <i class="fa-solid fa-angle-right"></i></button
+          ></a>
+        </div>
+        <div class="products">
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=fitness%20clothing&pd_rd_w=S3UNl&content-id=amzn1.sym.c9aac128-0f53-4ef3-9966-f21ec6e54087&pf_rd_p=c9aac128-0f53-4ef3-9966-f21ec6e54087&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/shirt.jpg" alt="Clothing"
+            /></a>
+            <p><strong>Clothing</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=fitness%20trackers&pd_rd_w=S3UNl&content-id=amzn1.sym.c9aac128-0f53-4ef3-9966-f21ec6e54087&pf_rd_p=c9aac128-0f53-4ef3-9966-f21ec6e54087&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/watch.jpg" alt="Trackers"
+            /></a>
+            <p><strong>Trackers</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=fitness%20equipment&pd_rd_w=S3UNl&content-id=amzn1.sym.c9aac128-0f53-4ef3-9966-f21ec6e54087&pf_rd_p=c9aac128-0f53-4ef3-9966-f21ec6e54087&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/equipment.jpg" alt="Equipment"
+            /></a>
+            <p><strong>Equipment</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=fitness&i=todays-deals&pd_rd_w=S3UNl&content-id=amzn1.sym.c9aac128-0f53-4ef3-9966-f21ec6e54087&pf_rd_p=c9aac128-0f53-4ef3-9966-f21ec6e54087&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/deals.jpg" alt="Deals"
+            /></a>
+            <p><strong>Deals</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="heading">
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=Trending%20Fashion&rh=p_36%3A-2500&pd_rd_w=cBfqC&content-id=amzn1.sym.44169bd5-8739-4693-852a-85b5c1bba30c&pf_rd_p=44169bd5-8739-4693-852a-85b5c1bba30c&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+          >
+            <h2>APPAREL UNDER $25</h2></a
+          >
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=Trending%20Fashion&rh=p_36%3A-2500&pd_rd_w=cBfqC&content-id=amzn1.sym.44169bd5-8739-4693-852a-85b5c1bba30c&pf_rd_p=44169bd5-8739-4693-852a-85b5c1bba30c&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+          >
+            <button class="arrow-h" onclick="changeCard(this)">
+              <i class="fa-solid fa-angle-right"></i></button
+          ></a>
+        </div>
+        <div class="products">
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=Women%20Clothing&rh=p_36%3A-2500&pd_rd_w=cBfqC&content-id=amzn1.sym.44169bd5-8739-4693-852a-85b5c1bba30c&pf_rd_p=44169bd5-8739-4693-852a-85b5c1bba30c&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/women.jpg" alt="Women"
+            /></a>
+            <p><strong>Women</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=Men%20Clothing&rh=p_36%3A-2500&pd_rd_w=cBfqC&content-id=amzn1.sym.44169bd5-8739-4693-852a-85b5c1bba30c&pf_rd_p=44169bd5-8739-4693-852a-85b5c1bba30c&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/images.jpg" alt="Men"
+            /></a>
+            <p><strong>Men</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=Girls%20Fashion&rh=p_36%3A-2500&pd_rd_w=cBfqC&content-id=amzn1.sym.44169bd5-8739-4693-852a-85b5c1bba30c&pf_rd_p=44169bd5-8739-4693-852a-85b5c1bba30c&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/girls.1.jfif" alt="Girls"
+            /></a>
+            <p><strong>Girls</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=Boys%20Fashion&rh=p_36%3A-2500&pd_rd_w=cBfqC&content-id=amzn1.sym.44169bd5-8739-4693-852a-85b5c1bba30c&pf_rd_p=44169bd5-8739-4693-852a-85b5c1bba30c&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/3.webp" alt="Boys"
+            /></a>
+            <p><strong>Boys</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function changeCard(button) {
+        const card = button.closest(".product-card");
+        const products = card.querySelector(".products");
+        products.scrollBy({
+          left: 200,
+          behavior: "smooth",
+        });
+      }
+    </script>
+    <!-- =================container 2================= -->
+    <div class="container">
+      <div class="product-card">
+        <div class="heading">
+          <a
+            href=" https://www.amazon.com/s/?_encoding=UTF8&k=home%20and%20kitchen&pd_rd_w=VauRw&content-id=amzn1.sym.53b730e4-44b4-4dd8-9d16-33dad482496e&pf_rd_p=53b730e4-44b4-4dd8-9d16-33dad482496e&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+            ><h2>DISCOVER HOME ESSENTIAL</h2></a
+          >
+          <a
+            href=" https://www.amazon.com/s/?_encoding=UTF8&k=home%20and%20kitchen&pd_rd_w=VauRw&content-id=amzn1.sym.53b730e4-44b4-4dd8-9d16-33dad482496e&pf_rd_p=53b730e4-44b4-4dd8-9d16-33dad482496e&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+            ><button class="arrow-h" onclick="changeCard(this)">
+              <i class="fa-solid fa-angle-right"></i></button
+          ></a>
+        </div>
+        <div class="products">
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=kitchen&pd_rd_w=VauRw&content-id=amzn1.sym.53b730e4-44b4-4dd8-9d16-33dad482496e&pf_rd_p=53b730e4-44b4-4dd8-9d16-33dad482496e&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/kitchen.1.jpg" alt="Kitchen"
+            /></a>
+            <p><strong>Kitchen</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=home%20decor&pd_rd_w=VauRw&content-id=amzn1.sym.53b730e4-44b4-4dd8-9d16-33dad482496e&pf_rd_p=53b730e4-44b4-4dd8-9d16-33dad482496e&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/home deco.jpg" alt="Home Decor"
+            /></a>
+            <p><strong>Home Decor</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=kitchen%20and%20dining&pd_rd_w=VauRw&content-id=amzn1.sym.53b730e4-44b4-4dd8-9d16-33dad482496e&pf_rd_p=53b730e4-44b4-4dd8-9d16-33dad482496e&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/dining.jpg" alt="Dining"
+            /></a>
+            <p><strong>Dining</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=smart%20home&pd_rd_w=VauRw&content-id=amzn1.sym.53b730e4-44b4-4dd8-9d16-33dad482496e&pf_rd_p=53b730e4-44b4-4dd8-9d16-33dad482496e&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/smart home.jpg" alt="Smart Home" />
+            </a>
+            <p><strong>Smart Home</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="heading">
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=women%20beauty%20accessories&pd_rd_w=DSju1&content-id=amzn1.sym.f6a2c042-2ecf-47e8-a7e7-4f295faaac92&pf_rd_p=f6a2c042-2ecf-47e8-a7e7-4f295faaac92&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+          >
+            <h2>ELEVATE YOUR STYLE</h2></a
+          >
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=women%20beauty%20accessories&pd_rd_w=DSju1&content-id=amzn1.sym.f6a2c042-2ecf-47e8-a7e7-4f295faaac92&pf_rd_p=f6a2c042-2ecf-47e8-a7e7-4f295faaac92&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+            ><button class="arrow-h" onclick="changeCard(this)">
+              <i class="fa-solid fa-angle-right"></i></button
+          ></a>
+        </div>
+        <div class="products">
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=jewelry&s=jewelry&crid=29VZ8XYV1DH23&sprefix=jewelery%2Caps%2C559&ref=nb_sb_noss_2&pd_rd_w=DSju1&content-id=amzn1.sym.f6a2c042-2ecf-47e8-a7e7-4f295faaac92&pf_rd_p=f6a2c042-2ecf-47e8-a7e7-4f295faaac92&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/jewelry.jpg" alt="Jewelry"
+            /></a>
+            <p><strong>Jewelry</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=handbags&s=handbags&ref=nb_sb_noss&pd_rd_w=DSju1&content-id=amzn1.sym.f6a2c042-2ecf-47e8-a7e7-4f295faaac92&pf_rd_p=f6a2c042-2ecf-47e8-a7e7-4f295faaac92&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/handbags.jpg" alt="HandBags"
+            /></a>
+            <p><strong>HandBags</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=women%20footwear&s=footwear&crid=1NSQTIVINJ4KO&sprefix=women%20footwear%2Caps%2C348&ref=nb_sb_noss_1&pd_rd_w=DSju1&content-id=amzn1.sym.f6a2c042-2ecf-47e8-a7e7-4f295faaac92&pf_rd_p=f6a2c042-2ecf-47e8-a7e7-4f295faaac92&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/foot wears.jpg" alt="Footwear"
+            /></a>
+            <p><strong>Footwear</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=beauty&rh=n%3A3760911&s=beauty&ds=v1%3A8F1YeKbPDWQwHucZMiCtWcXmRxkIitultGQROzcjX%2BM&crid=1I35URXMXX1AI&qid=1711610480&rnid=2941120011&sprefix=beauty%2Caps%2C379&ref=sr_nr_n_1&pd_rd_w=DSju1&content-id=amzn1.sym.f6a2c042-2ecf-47e8-a7e7-4f295faaac92&pf_rd_p=f6a2c042-2ecf-47e8-a7e7-4f295faaac92&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/beauty.jpg" alt="Beauty"
+            /></a>
+            <p><strong>Beauty</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="heading">
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=beauty%20and%20personal%20care&rh=n%3A3760911&s=beauty&ds=v1%3Age3EU%2FLbea9a%2Bjt2rQDcZgHxVXWk00w%2B7Wv%2BvLGnyOI&crid=2V81F8U4XHNWU&qid=1711570639&rnid=2941120011&sprefix=beauty%20and%20personal%20care%2Caps%2C294&ref=sr_nr_n_1&pd_rd_w=cIpLO&content-id=amzn1.sym.7fc6b5fc-038f-40e2-b1fc-4ac8e7f5520f&pf_rd_p=7fc6b5fc-038f-40e2-b1fc-4ac8e7f5520f&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+          >
+            <h2>GLOW WITH CONFIDENCE</h2></a
+          >
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=beauty%20and%20personal%20care&rh=n%3A3760911&s=beauty&ds=v1%3Age3EU%2FLbea9a%2Bjt2rQDcZgHxVXWk00w%2B7Wv%2BvLGnyOI&crid=2V81F8U4XHNWU&qid=1711570639&rnid=2941120011&sprefix=beauty%20and%20personal%20care%2Caps%2C294&ref=sr_nr_n_1&pd_rd_w=cIpLO&content-id=amzn1.sym.7fc6b5fc-038f-40e2-b1fc-4ac8e7f5520f&pf_rd_p=7fc6b5fc-038f-40e2-b1fc-4ac8e7f5520f&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+          >
+            <button class="arrow-h" onclick="changeCard(this)">
+              <i class="fa-solid fa-angle-right"></i></button
+          ></a>
+        </div>
+        <div class="products">
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=hair%20care&s=haircare&crid=1BCOX88WP0JE3&sprefix=Hair%20Care%2Caps%2C450&ref=nb_sb_ss_ts-doa-p_1_9&pd_rd_w=cIpLO&content-id=amzn1.sym.7fc6b5fc-038f-40e2-b1fc-4ac8e7f5520f&pf_rd_p=7fc6b5fc-038f-40e2-b1fc-4ac8e7f5520f&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/hair care.jpg" alt="Hair Care"
+            /></a>
+            <p><strong>Hair Care</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=fragrances&s=fragrance&crid=2N9LP5ZFG4EUH&sprefix=fragrances%2Caps%2C324&ref=nb_sb_noss_1&pd_rd_w=cIpLO&content-id=amzn1.sym.7fc6b5fc-038f-40e2-b1fc-4ac8e7f5520f&pf_rd_p=7fc6b5fc-038f-40e2-b1fc-4ac8e7f5520f&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/fragrance.jpg" alt="Fragrance"
+            /></a>
+            <p><strong>Fragrance</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=Make%20up&s=makeup&crid=3NDX7Z4EE382R&sprefix=make%20u%2Caps%2C413&ref=nb_sb_noss_2&pd_rd_w=cIpLO&content-id=amzn1.sym.7fc6b5fc-038f-40e2-b1fc-4ac8e7f5520f&pf_rd_p=7fc6b5fc-038f-40e2-b1fc-4ac8e7f5520f&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/make-up.jpg" alt="Make-Up"
+            /></a>
+            <p><strong>Make-Up</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=skin%20care&s=skincare&crid=121DOFB1L73FA&sprefix=Skin%20%2Caps%2C310&ref=nb_sb_ss_ts-doa-p_1_5&pd_rd_w=cIpLO&content-id=amzn1.sym.7fc6b5fc-038f-40e2-b1fc-4ac8e7f5520f&pf_rd_p=7fc6b5fc-038f-40e2-b1fc-4ac8e7f5520f&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/skincare.jpg" alt="Skin Care"
+            /></a>
+            <p><strong>Skin Care</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="heading">
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=Best%20sellers%20in%20computers&pd_rd_w=4Bpj7&content-id=amzn1.sym.9d197147-11a6-45c5-8993-7d0f4d56abb2&pf_rd_p=9d197147-11a6-45c5-8993-7d0f4d56abb2&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+          >
+            <h2>UPGRADE YOUR SETUP</h2></a
+          >
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=Best%20sellers%20in%20computers&pd_rd_w=4Bpj7&content-id=amzn1.sym.9d197147-11a6-45c5-8993-7d0f4d56abb2&pf_rd_p=9d197147-11a6-45c5-8993-7d0f4d56abb2&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+          >
+            <button class="arrow-h" onclick="changeCard(this)">
+              <i class="fa-solid fa-angle-right"></i></button
+          ></a>
+        </div>
+        <div class="products">
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=laptops&pd_rd_w=4Bpj7&content-id=amzn1.sym.9d197147-11a6-45c5-8993-7d0f4d56abb2&pf_rd_p=9d197147-11a6-45c5-8993-7d0f4d56abb2&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/5.jpg" alt="Laptop"
+            /></a>
+            <p><strong>Laptop</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=hard%20drives&pd_rd_w=4Bpj7&content-id=amzn1.sym.9d197147-11a6-45c5-8993-7d0f4d56abb2&pf_rd_p=9d197147-11a6-45c5-8993-7d0f4d56abb2&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/hard drives 1.jpg " alt="Hard Drive"
+            /></a>
+            <p><strong>Hard Drive</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=desktop%20PCs&pd_rd_w=4Bpj7&content-id=amzn1.sym.9d197147-11a6-45c5-8993-7d0f4d56abb2&pf_rd_p=9d197147-11a6-45c5-8993-7d0f4d56abb2&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/pcs.jpg" alt="PC's"
+            /></a>
+            <p><strong>PC's</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=computer%20monitors&pd_rd_w=4Bpj7&content-id=amzn1.sym.9d197147-11a6-45c5-8993-7d0f4d56abb2&pf_rd_p=9d197147-11a6-45c5-8993-7d0f4d56abb2&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/monitors.jpg" alt="Monitors"
+            /></a>
+            <p><strong>Monitors</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function changeCard(button) {
+        const card = button.closest(".product-card");
+        const products = card.querySelector(".products");
+        products.scrollBy({
+          left: 200,
+          behavior: "smooth",
+        });
+      }
+    </script>
+    <!-- =================container3================= -->
+    <div class="container">
+      <div class="product-card">
+        <div class="heading">
+          <a
+            href=" https://www.amazon.com/s/?_encoding=UTF8&k=Best%20sellers%20in%20Shoes&pd_rd_w=mPW5h&content-id=amzn1.sym.acbd6832-a460-4b1c-8723-1a2289c0c8d4&pf_rd_p=acbd6832-a460-4b1c-8723-1a2289c0c8d4&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+            ><h2>STEP INTO FASHION</h2></a
+          >
+          <a
+            href=" https://www.amazon.com/s/?_encoding=UTF8&k=Best%20sellers%20in%20Shoes&pd_rd_w=mPW5h&content-id=amzn1.sym.acbd6832-a460-4b1c-8723-1a2289c0c8d4&pf_rd_p=acbd6832-a460-4b1c-8723-1a2289c0c8d4&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+            ><button class="arrow-h" onclick="changeCard(this)">
+              <i class="fa-solid fa-angle-right"></i></button
+          ></a>
+        </div>
+        <div class="products">
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=WOmen%20Shoes&crid=28W45G8DSSR8D&sprefix=women%20shoes%2Caps%2C201&ref=nb_sb_noss_1&pd_rd_w=mPW5h&content-id=amzn1.sym.acbd6832-a460-4b1c-8723-1a2289c0c8d4&pf_rd_p=acbd6832-a460-4b1c-8723-1a2289c0c8d4&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/women's.jpg" alt="Women's"
+            /></a>
+            <p><strong>Women's</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=Men%20Shoes&crid=1EPDFY5HKHDYE&sprefix=men%20shoes%2Caps%2C218&ref=nb_sb_noss_1&pd_rd_w=mPW5h&content-id=amzn1.sym.acbd6832-a460-4b1c-8723-1a2289c0c8d4&pf_rd_p=acbd6832-a460-4b1c-8723-1a2289c0c8d4&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/mens.jpg" alt="Men"
+            /></a>
+            <p><strong>Mens</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=Kid%20Shoes&crid=162GNE57OBSW9&sprefix=kid%20shoes%2Caps%2C202&ref=nb_sb_noss_1&pd_rd_w=mPW5h&content-id=amzn1.sym.acbd6832-a460-4b1c-8723-1a2289c0c8d4&pf_rd_p=acbd6832-a460-4b1c-8723-1a2289c0c8d4&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/kids.jpg" alt="Kid's"
+            /></a>
+            <p><strong>Kid's</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=Shoes&crid=1W98ULI1UE6FF&sprefix=shoe%2Caps%2C196&ref=nb_sb_noss_2&pd_rd_w=mPW5h&content-id=amzn1.sym.acbd6832-a460-4b1c-8723-1a2289c0c8d4&pf_rd_p=acbd6832-a460-4b1c-8723-1a2289c0c8d4&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/all shoes.jpg" alt="AllShoes" />
+            </a>
+            <p><strong>All Shoes</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="heading">
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=home%20and%20kitchen&rh=n%3A1055398&ds=v1%3A2i5uLM9rbHauK2WQIW7aVpkjS%2FIa579cCb3VDdtZt3Q&crid=NGBO38O9XMB2&qid=1711655233&rnid=2941120011&sprefix=h%2Caps%2C2682&ref=sr_nr_n_1&pd_rd_w=vrh6q&content-id=amzn1.sym.79ec2e7d-90d5-4a41-ba9b-796d848fdca3&pf_rd_p=79ec2e7d-90d5-4a41-ba9b-796d848fdca3&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+          >
+            <h2>HOME hORMONY</h2></a
+          >
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=home%20and%20kitchen&rh=n%3A1055398&ds=v1%3A2i5uLM9rbHauK2WQIW7aVpkjS%2FIa579cCb3VDdtZt3Q&crid=NGBO38O9XMB2&qid=1711655233&rnid=2941120011&sprefix=h%2Caps%2C2682&ref=sr_nr_n_1&pd_rd_w=vrh6q&content-id=amzn1.sym.79ec2e7d-90d5-4a41-ba9b-796d848fdca3&pf_rd_p=79ec2e7d-90d5-4a41-ba9b-796d848fdca3&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+            ><button class="arrow-h" onclick="changeCard(this)">
+              <i class="fa-solid fa-angle-right"></i></button
+          ></a>
+        </div>
+        <div class="products">
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=kitchen%20essentials&crid=24Z1NQMIBO2T1&sprefix=Kitchen%20e%2Caps%2C393&ref=nb_sb_ss_ts-doa-p_1_9&pd_rd_w=vrh6q&content-id=amzn1.sym.79ec2e7d-90d5-4a41-ba9b-796d848fdca3&pf_rd_p=79ec2e7d-90d5-4a41-ba9b-796d848fdca3&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img
+                src="assets/images/kitchen essentials.jpg"
+                alt="Kitchen Essentials"
+            /></a>
+            <p><strong>Kitchen Essentails</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=home%20sofa%20living%20room&crid=2MDKQCD2EWFF1&sprefix=home%20sofa%2Caps%2C518&ref=nb_sb_ss_ts-doa-p_2_9&pd_rd_w=vrh6q&content-id=amzn1.sym.79ec2e7d-90d5-4a41-ba9b-796d848fdca3&pf_rd_p=79ec2e7d-90d5-4a41-ba9b-796d848fdca3&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/home -comfort.jpg" alt="Home comfort"
+            /></a>
+            <p><strong>Home Comfort</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=home%20decor&ref=nb_sb_noss&pd_rd_w=vrh6q&content-id=amzn1.sym.79ec2e7d-90d5-4a41-ba9b-796d848fdca3&pf_rd_p=79ec2e7d-90d5-4a41-ba9b-796d848fdca3&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img
+                src="assets/images/decorate with elegance.jpg"
+                alt="Hard Drives"
+            /></a>
+            <p><strong>Decorate With Elegance</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=Home%20decor&rh=n%3A495224&ds=v1%3Ad8PIl7GYdT%2BCEGeMA4ixUYjEdTULiQg7N7osGCYpgxM&crid=3BC8FWN3B6UZW&qid=1711650202&rnid=2941120011&sprefix=home%20%2Caps%2C1391&ref=sr_nr_n_8&pd_rd_w=vrh6q&content-id=amzn1.sym.79ec2e7d-90d5-4a41-ba9b-796d848fdca3&pf_rd_p=79ec2e7d-90d5-4a41-ba9b-796d848fdca3&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/light it right.jpg" alt=" Light it Right"
+            /></a>
+            <p><strong>Light it Right</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="heading">
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=Shoes&rh=p_36%3A-5000&pd_rd_w=ireaJ&content-id=amzn1.sym.d4927306-08c9-461e-90fc-5e5e4a28b84b&pf_rd_p=d4927306-08c9-461e-90fc-5e5e4a28b84b&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+          >
+            <h2>STYLISH SHOES $50</h2></a
+          >
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=Shoes&rh=p_36%3A-5000&pd_rd_w=ireaJ&content-id=amzn1.sym.d4927306-08c9-461e-90fc-5e5e4a28b84b&pf_rd_p=d4927306-08c9-461e-90fc-5e5e4a28b84b&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+          >
+            <button class="arrow-h" onclick="changeCard(this)">
+              <i class="fa-solid fa-angle-right"></i></button
+          ></a>
+        </div>
+        <div class="products">
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=women%20footwear&rh=p_36%3A-5000&pd_rd_w=ireaJ&content-id=amzn1.sym.d4927306-08c9-461e-90fc-5e5e4a28b84b&pf_rd_p=d4927306-08c9-461e-90fc-5e5e4a28b84b&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/women shoes.jpg" alt="Women's"
+            /></a>
+            <p><strong>Women's</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=men%20footwear&rh=p_36%3A-5000&pd_rd_w=ireaJ&content-id=amzn1.sym.d4927306-08c9-461e-90fc-5e5e4a28b84b&pf_rd_p=d4927306-08c9-461e-90fc-5e5e4a28b84b&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/men shoes.jpg" alt="Men's"
+            /></a>
+            <p><strong>Men's</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=girls%20footwear&rh=p_36%3A-5000&pd_rd_w=ireaJ&content-id=amzn1.sym.d4927306-08c9-461e-90fc-5e5e4a28b84b&pf_rd_p=d4927306-08c9-461e-90fc-5e5e4a28b84b&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/girls shoes.jpg" alt="Girls"
+            /></a>
+            <p><strong>Girls</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=boys%20footwear&rh=p_36%3A-5000&pd_rd_w=ireaJ&content-id=amzn1.sym.d4927306-08c9-461e-90fc-5e5e4a28b84b&pf_rd_p=d4927306-08c9-461e-90fc-5e5e4a28b84b&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/boys shoes.jpg" alt="Boys"
+            /></a>
+            <p><strong>Boys</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="heading">
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=Best%20sellers%20in%20pets&pd_rd_w=lArqX&content-id=amzn1.sym.1f0ba011-0583-4bad-bb49-3ee32d4b860a&pf_rd_p=1f0ba011-0583-4bad-bb49-3ee32d4b860a&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+          >
+            <h2>LOVE YOUR PETS</h2></a
+          >
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=Best%20sellers%20in%20pets&pd_rd_w=lArqX&content-id=amzn1.sym.1f0ba011-0583-4bad-bb49-3ee32d4b860a&pf_rd_p=1f0ba011-0583-4bad-bb49-3ee32d4b860a&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+          >
+            <button class="arrow-h" onclick="changeCard(this)">
+              <i class="fa-solid fa-angle-right"></i></button
+          ></a>
+        </div>
+        <div class="products">
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=pet%20dog%20supplies&pd_rd_w=lArqX&content-id=amzn1.sym.1f0ba011-0583-4bad-bb49-3ee32d4b860a&pf_rd_p=1f0ba011-0583-4bad-bb49-3ee32d4b860a&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/dogs.jpg" alt="Dogs"
+            /></a>
+            <p><strong>Dogs</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=pet%20cat%20supplies&pd_rd_w=lArqX&content-id=amzn1.sym.1f0ba011-0583-4bad-bb49-3ee32d4b860a&pf_rd_p=1f0ba011-0583-4bad-bb49-3ee32d4b860a&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/cats.jpg" alt="Cats"
+            /></a>
+            <p><strong>Cats</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=small%20pet%20supplies&pd_rd_w=lArqX&content-id=amzn1.sym.1f0ba011-0583-4bad-bb49-3ee32d4b860a&pf_rd_p=1f0ba011-0583-4bad-bb49-3ee32d4b860a&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/small pets.jpg" alt="Small Pet"
+            /></a>
+            <p><strong>Small Pet</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/gp/goldbox/?ie=UTF8&discounts-widget=%2522%257B%255C%2522state%255C%2522%253A%257B%255C%2522refinementFilters%255C%2522%253A%257B%255C%2522departments%255C%2522%253A%255B%255C%25222619534011%255C%2522%255D%257D%257D%252C%255C%2522version%255C%2522%253A1%257D%2522&pd_rd_w=lArqX&content-id=amzn1.sym.1f0ba011-0583-4bad-bb49-3ee32d4b860a&pf_rd_p=1f0ba011-0583-4bad-bb49-3ee32d4b860a&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/deals 1.jpg" alt="Deals"
+            /></a>
+            <p><strong>Deals</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function changeCard(button) {
+        const card = button.closest(".product-card");
+        const products = card.querySelector(".products");
+        products.scrollBy({
+          left: 200,
+          behavior: "smooth",
+        });
+      }
+    </script>
+    <!-- =================container4================= -->
+    <div class="container">
+      <div class="product-card">
+        <div class="heading">
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=Video%20games%20%26%20accessories&pd_rd_w=hT6yU&content-id=amzn1.sym.9cb3c994-ef2f-4bf0-92eb-3dcb97ae83bc&pf_rd_p=9cb3c994-ef2f-4bf0-92eb-3dcb97ae83bc&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+            ><h2>GAME ACCESSRIES</h2></a
+          >
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=Video%20games%20%26%20accessories&pd_rd_w=hT6yU&content-id=amzn1.sym.9cb3c994-ef2f-4bf0-92eb-3dcb97ae83bc&pf_rd_p=9cb3c994-ef2f-4bf0-92eb-3dcb97ae83bc&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+            ><button class="arrow-h" onclick="changeCard(this)">
+              <i class="fa-solid fa-angle-right"></i></button
+          ></a>
+        </div>
+        <div class="products">
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=xbox%20controller&pd_rd_w=V16dr&content-id=amzn1.sym.9cb3c994-ef2f-4bf0-92eb-3dcb97ae83bc&pf_rd_p=9cb3c994-ef2f-4bf0-92eb-3dcb97ae83bc&pf_rd_r=KR35ALKUKOL4SUQWRAM0&pd_rd_wg=cTNQt&pd_rd_r=2b535e2d-c797-40e7-9f38-b902fea8c657&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/xbox.jpg" alt="Control"
+            /></a>
+            <p><strong>Xbox Control</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=Nintendo&pd_rd_w=V16dr&content-id=amzn1.sym.9cb3c994-ef2f-4bf0-92eb-3dcb97ae83bc&pf_rd_p=9cb3c994-ef2f-4bf0-92eb-3dcb97ae83bc&pf_rd_r=KR35ALKUKOL4SUQWRAM0&pd_rd_wg=cTNQt&pd_rd_r=2b535e2d-c797-40e7-9f38-b902fea8c657&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/nintendo.jpg" alt="nintendo"
+            /></a>
+            <p><strong>Nintendo</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=vr%20headset&pd_rd_w=V16dr&content-id=amzn1.sym.9cb3c994-ef2f-4bf0-92eb-3dcb97ae83bc&pf_rd_p=9cb3c994-ef2f-4bf0-92eb-3dcb97ae83bc&pf_rd_r=KR35ALKUKOL4SUQWRAM0&pd_rd_wg=cTNQt&pd_rd_r=2b535e2d-c797-40e7-9f38-b902fea8c657&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/vr headset.jpg" alt="Vr headset"
+            /></a>
+            <p><strong>Vr headset</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=ps5%20accessories&pd_rd_w=V16dr&content-id=amzn1.sym.9cb3c994-ef2f-4bf0-92eb-3dcb97ae83bc&pf_rd_p=9cb3c994-ef2f-4bf0-92eb-3dcb97ae83bc&pf_rd_r=KR35ALKUKOL4SUQWRAM0&pd_rd_wg=cTNQt&pd_rd_r=2b535e2d-c797-40e7-9f38-b902fea8c657&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img
+                src="assets/images/ps5 accessories.jpg"
+                alt="ps5 accessories"
+              />
+            </a>
+            <p><strong>PS5 Accessories</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="heading">
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=apparel&crid=Q5Z23DSCPXLL&sprefix=apparel%2Caps%2C641&ref=nb_sb_noss_1&pd_rd_w=80D4g&content-id=amzn1.sym.e35e6dbe-44d7-47bb-b5be-4eea3a61b87d&pf_rd_p=e35e6dbe-44d7-47bb-b5be-4eea3a61b87d&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+          >
+            <h2>STEP INTO STYLE</h2></a
+          >
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=apparel&crid=Q5Z23DSCPXLL&sprefix=apparel%2Caps%2C641&ref=nb_sb_noss_1&pd_rd_w=80D4g&content-id=amzn1.sym.e35e6dbe-44d7-47bb-b5be-4eea3a61b87d&pf_rd_p=e35e6dbe-44d7-47bb-b5be-4eea3a61b87d&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+            ><button class="arrow-h" onclick="changeCard(this)">
+              <i class="fa-solid fa-angle-right"></i></button
+          ></a>
+        </div>
+        <div class="products">
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=Men%20apparel&i=fashion-mens-clothing&ref=nb_sb_noss&pd_rd_w=VJk9x&content-id=amzn1.sym.e35e6dbe-44d7-47bb-b5be-4eea3a61b87d&pf_rd_p=e35e6dbe-44d7-47bb-b5be-4eea3a61b87d&pf_rd_r=KR35ALKUKOL4SUQWRAM0&pd_rd_wg=cTNQt&pd_rd_r=2b535e2d-c797-40e7-9f38-b902fea8c657&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/men clothes.jpg" alt="men clothes"
+            /></a>
+            <p><strong>Men Clothes</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=women%20apparel&i=fashion-womens-clothing&ref=nb_sb_noss&pd_rd_w=VJk9x&content-id=amzn1.sym.e35e6dbe-44d7-47bb-b5be-4eea3a61b87d&pf_rd_p=e35e6dbe-44d7-47bb-b5be-4eea3a61b87d&pf_rd_r=KR35ALKUKOL4SUQWRAM0&pd_rd_wg=cTNQt&pd_rd_r=2b535e2d-c797-40e7-9f38-b902fea8c657&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/womens clothes.jpg" alt="Women Clothes"
+            /></a>
+            <p><strong>Women Clothes</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=Women%20shoes&rh=n%3A679337011&ds=v1%3AieeQFlUEMhdauWLU4xYDBCuWMjjtqrB4PosgiuElC10&qid=1711609183&rnid=2941120011&ref=sr_nr_n_1&pd_rd_w=VJk9x&content-id=amzn1.sym.e35e6dbe-44d7-47bb-b5be-4eea3a61b87d&pf_rd_p=e35e6dbe-44d7-47bb-b5be-4eea3a61b87d&pf_rd_r=KR35ALKUKOL4SUQWRAM0&pd_rd_wg=cTNQt&pd_rd_r=2b535e2d-c797-40e7-9f38-b902fea8c657&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/shoes.jpg" alt="Women Shoes"
+            /></a>
+            <p><strong>Women Shoes</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=Men%20shoes&rh=n%3A679255011&ds=v1%3ADAG6%2FbbUraQNwdSZaJEGu8AdlrS8aP%2FXSYVAGfE0msU&crid=301I98TJIR9PN&qid=1711609694&rnid=2941120011&sprefix=men%20shoe%2Caps%2C572&ref=sr_nr_n_1&pd_rd_w=VJk9x&content-id=amzn1.sym.e35e6dbe-44d7-47bb-b5be-4eea3a61b87d&pf_rd_p=e35e6dbe-44d7-47bb-b5be-4eea3a61b87d&pf_rd_r=KR35ALKUKOL4SUQWRAM0&pd_rd_wg=cTNQt&pd_rd_r=2b535e2d-c797-40e7-9f38-b902fea8c657&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/shoes1.jpg" alt="Men Shoes"
+            /></a>
+            <p><strong>Men Shoes</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="heading">
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=wellness%20fashion%20accessories&pd_rd_w=zruY8&content-id=amzn1.sym.211aa045-1332-4e45-a940-a381a02d0925&pf_rd_p=211aa045-1332-4e45-a940-a381a02d0925&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+          >
+            <h2>FASHION HUB</h2></a
+          >
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=wellness%20fashion%20accessories&pd_rd_w=zruY8&content-id=amzn1.sym.211aa045-1332-4e45-a940-a381a02d0925&pf_rd_p=211aa045-1332-4e45-a940-a381a02d0925&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+          >
+            <button class="arrow-h" onclick="changeCard(this)">
+              <i class="fa-solid fa-angle-right"></i></button
+          ></a>
+        </div>
+        <div class="products">
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=fashion%20accessories&crid=JK7AYC5KWCQ0&sprefix=fashionccessories%2Caps%2C809&ref=nb_sb_noss&pd_rd_w=tWWUr&content-id=amzn1.sym.211aa045-1332-4e45-a940-a381a02d0925&pf_rd_p=211aa045-1332-4e45-a940-a381a02d0925&pf_rd_r=KR35ALKUKOL4SUQWRAM0&pd_rd_wg=cTNQt&pd_rd_r=2b535e2d-c797-40e7-9f38-b902fea8c657&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/fashion 1.jpg" alt="FASHION Accessories"
+            /></a>
+            <p><strong>fashion Accessories</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=men%20accessories&rh=n%3A7147441011%2Cn%3A2474937011&ds=v1%3AsysinAL9EFC%2BBDdgvZlc3oMnrU3cuXqH8uEfZoR4yXI&crid=1P70TQ7OWUMC4&qid=1711636213&rnid=2941120011&sprefix=men%20accessories%2Caps%2C449&ref=sr_nr_n_2&pd_rd_w=tWWUr&content-id=amzn1.sym.211aa045-1332-4e45-a940-a381a02d0925&pf_rd_p=211aa045-1332-4e45-a940-a381a02d0925&pf_rd_r=KR35ALKUKOL4SUQWRAM0&pd_rd_wg=cTNQt&pd_rd_r=2b535e2d-c797-40e7-9f38-b902fea8c657&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/Men 2.jpg" alt="Men Accessories"
+            /></a>
+            <p><strong>Men Accessories</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=health%20and%20beauty&s=health&crid=3IX9BPZZMYTFE&sprefix=Health%20and%20%2Caps%2C809&ref=nb_sb_ss_ts-doa-p_2_11&pd_rd_w=tWWUr&content-id=amzn1.sym.211aa045-1332-4e45-a940-a381a02d0925&pf_rd_p=211aa045-1332-4e45-a940-a381a02d0925&pf_rd_r=KR35ALKUKOL4SUQWRAM0&pd_rd_wg=cTNQt&pd_rd_r=2b535e2d-c797-40e7-9f38-b902fea8c657&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/h & b.jpg" alt="health and beauty"
+            /></a>
+            <p><strong>Health and Beauty</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=Sports&rh=n%3A3375251&s=sports&ds=v1%3AGZm447WqoGRbTfl7lslUKTxQJ%2BHCWV9C8fqZ%2BIlexyI&qid=1711608458&rnid=2941120011&ref=sr_nr_n_6&pd_rd_w=tWWUr&content-id=amzn1.sym.211aa045-1332-4e45-a940-a381a02d0925&pf_rd_p=211aa045-1332-4e45-a940-a381a02d0925&pf_rd_r=KR35ALKUKOL4SUQWRAM0&pd_rd_wg=cTNQt&pd_rd_r=2b535e2d-c797-40e7-9f38-b902fea8c657&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/sport.jpg" alt="Sport"
+            /></a>
+            <p><strong>Sports</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="heading">
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=home%20bedding&pd_rd_w=Sq3an&content-id=amzn1.sym.36632b8b-0899-420a-91cc-276346c3b889&pf_rd_p=36632b8b-0899-420a-91cc-276346c3b889&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+          >
+            <h2>FIND IN HOME</h2></a
+          >
+          <a
+            href="https://www.amazon.com/s/?_encoding=UTF8&k=home%20bedding&pd_rd_w=Sq3an&content-id=amzn1.sym.36632b8b-0899-420a-91cc-276346c3b889&pf_rd_p=36632b8b-0899-420a-91cc-276346c3b889&pf_rd_r=M9Y7PEEQ3VLHADPLM642&pd_rd_wg=Eiu3h&pd_rd_r=cd0b9e51-1211-4399-8ebb-7180fde7913b&ref_=pd_hp_d_r_btf_unk"
+            target="_blank"
+          >
+            <button class="arrow-h" onclick="changeCard(this)">
+              <i class="fa-solid fa-angle-right"></i></button
+          ></a>
+        </div>
+        <div class="products">
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=Bedsheets&pd_rd_w=dVog4&content-id=amzn1.sym.36632b8b-0899-420a-91cc-276346c3b889&pf_rd_p=36632b8b-0899-420a-91cc-276346c3b889&pf_rd_r=KR35ALKUKOL4SUQWRAM0&pd_rd_wg=cTNQt&pd_rd_r=2b535e2d-c797-40e7-9f38-b902fea8c657&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/bed sheet.jpg" alt="bed sheet"
+            /></a>
+            <p><strong>Bed Sheet</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=Pillows&pd_rd_w=dVog4&content-id=amzn1.sym.36632b8b-0899-420a-91cc-276346c3b889&pf_rd_p=36632b8b-0899-420a-91cc-276346c3b889&pf_rd_r=KR35ALKUKOL4SUQWRAM0&pd_rd_wg=cTNQt&pd_rd_r=2b535e2d-c797-40e7-9f38-b902fea8c657&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/pillows.jpg" alt="pillows"
+            /></a>
+            <p><strong>Pillows</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=duvet%20covers&pd_rd_w=dVog4&content-id=amzn1.sym.36632b8b-0899-420a-91cc-276346c3b889&pf_rd_p=36632b8b-0899-420a-91cc-276346c3b889&pf_rd_r=KR35ALKUKOL4SUQWRAM0&pd_rd_wg=cTNQt&pd_rd_r=2b535e2d-c797-40e7-9f38-b902fea8c657&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/duvet covers.jpg" alt="duvet covers"
+            /></a>
+            <p><strong>Duvet Covers</strong></p>
+          </div>
+          <div class="item">
+            <a
+              href="https://www.amazon.com/s/?_encoding=UTF8&k=Throws&pd_rd_w=dVog4&content-id=amzn1.sym.36632b8b-0899-420a-91cc-276346c3b889&pf_rd_p=36632b8b-0899-420a-91cc-276346c3b889&pf_rd_r=KR35ALKUKOL4SUQWRAM0&pd_rd_wg=cTNQt&pd_rd_r=2b535e2d-c797-40e7-9f38-b902fea8c657&ref_=pd_hp_d_r_btf_unk"
+              target="_blank"
+            >
+              <img src="assets/images/throws.jpg" alt="throws"
+            /></a>
+            <p><strong>Throws</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-----------------Second slider------------------------------------->
+
+    <div class="slider-container">
+      <button class="prev" id="prev">&#10094;</button>
+
+      <div class="cards-wrapper" id="cardsWrapper">
+        <div class="Second-card">
+          <img
+            src="https://m.media-amazon.com/images/I/71gm8v4uPBL._AC_SL1500_.jpg"
+            alt="Wireless Earbuds"
+          />
+          <h3>Iphone 12pro</h3>
+          <p>$399.99</p>
+        </div>
+
+        <div class="Second-card">
+          <img src="assets/images/watches.webp" alt="Smart Watch" />
+          <h3>Smart Watch</h3>
+          <p>$49.99</p>
+        </div>
+
+        <div class="Second-card">
+          <img
+            src="https://m.media-amazon.com/images/I/81QpkIctqPL._AC_SL1500_.jpg"
+            alt="Backpack"
+          />
+          <h3>LED Screen</h3>
+          <p>$300.99</p>
+        </div>
+
+        <div class="Second-card">
+          <img
+            src="https://m.media-amazon.com/images/I/71jG+e7roXL._AC_SL1500_.jpg"
+            alt="Laptop"
+          />
+          <h3>Laptop</h3>
+          <p>$699.99</p>
+        </div>
+
+        <div class="Second-card">
+          <img src="assets/images/sport shoes.jfif" alt="Sports Shoes" />
+          <h3>Sports Shoes</h3>
+          <p>$59.99</p>
+        </div>
+
+        <div class="Second-card">
+          <img
+            src="https://m.media-amazon.com/images/I/61CGHv6kmWL._AC_SL1500_.jpg"
+            alt="Headphones"
+          />
+          <h3>Headphones</h3>
+          <p>$79.99</p>
+        </div>
+      </div>
+
+      <button class="next" id="next">&#10095;</button>
+    </div>
+
+    <script>
+      function changeCard(button) {
+        const card = button.closest(".product-card");
+        const products = card.querySelector(".products");
+        products.scrollBy({
+          left: 200,
+          behavior: "smooth",
+        });
+      }
+    </script>
+    <!------------------------------------ Sign In Section ---------------------------------->
+    <div class="signin-section">
+      <div class="signin-section">
+        <h3>See personalized recommendations</h3>
+
+        <button class="signin-btn" onclick="signIn()">Sign in</button>
+        <p>New customer? <a href="#" target="_blank">Start here.</a></p>
+      </div>
+    </div>
+    <script>
+      function signIn() {
+        window.open(
+          "https://www.amazon.com/ap/signin?openid.mode=checkid_setup&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0&openid.return_to=https%3A%2F%2Fwww.amazon.com%2Fref%3Drhf_sign_in&openid.assoc_handle=usflex&openid.pape.max_auth_age=0",
+          "_blank",
+        );
+      }
+    </script>
+    <!---------------------Footer------------------------>
+    <button class="back-top" onclick="backToTop()">Back to top</button>
+
+    <footer>
+      <div class="footer-main">
+        <div class="footer-columns">
+          <div class="footer-column">
+            <h3>Get to Know Us</h3>
+            <a href="https://www.amazon.jobs/" target="_blank">Careers</a>
+            <a
+              href="https://blog.aboutamazon.com/?utm_source=gateway&utm_medium=footer/"
+              target="_blank"
+              >Blog</a
+            >
+            <a
+              href="https://www.aboutamazon.com/?utm_source=gateway&utm_medium=footer"
+              target="_blank"
+              >About Amazon</a
+            >
+            <a href="https://www.amazon.com/ir" target="_blank"
+              >Investor Relations</a
+            >
+            <a
+              href="https://www.amazon.com/gp/browse.html?node=2102313011&ref_=footer_devices"
+              target="_blank"
+              >Amazon Devices</a
+            >
+            <a href="https://www.amazon.science/" target="_blank"
+              >Amazon Science</a
+            >
+          </div>
+
+          <div class="footer-column">
+            <h3>Make Money with Us</h3>
+            <a
+              href="https://services.amazon.com/sell.html?ld=AZFSSOA&ref_=footer_soa"
+              target="_blank"
+              >Sell products on Amazon</a
+            >
+            <a
+              href="https://services.amazon.com/amazon-business.html?ld=usb2bunifooter&ref_=footer_b2b"
+              target="_blank"
+              >Sell on Amazon Business</a
+            >
+            <a href="https://developer.amazon.com/ " target="_blank"
+              >Become an Affiliate</a
+            >
+            <a
+              href="https://advertising.amazon.com/?ref=ext_amzn_ftr"
+              target="_blank"
+              >Advertise Your Products</a
+            >
+            <a
+              href="https://www.amazon.com/gp/seller-account/mm-summary-page.html?ld=AZFooterSelfPublish&topic=200260520&ref_=footer_publishing"
+              target="_blank"
+              >Self-Publish with Us</a
+            >
+          </div>
+
+          <div class="footer-column">
+            <h3>Amazon Payment Products</h3>
+            <a
+              href="https://www.amazon.com/dp/B07984JN3L?plattr=ACOMFO&ie=UTF-8"
+              target="_blank"
+              >Amazon Business Card</a
+            >
+            <a
+              href="https://www.amazon.com/gp/browse.html?node=16218619011&ref_=footer_swp"
+              target="_blank"
+              >Shop with Points</a
+            >
+            <a
+              href="https://www.amazon.com/dp/B0CHTVMXZJ?th=1?ref_=footer_reload_us"
+              target="_blank"
+              >Reload Your Balance</a
+            >
+            <a
+              href="https://www.amazon.com/gp/browse.html?node=388305011&ref_=footer_tfx"
+              target="_blank"
+              >Amazon Currency Converter</a
+            >
+          </div>
+
+          <div class="footer-column">
+            <h3>Let Us Help You</h3>
+            <a
+              href="https://www.amazon.com/gp/css/homepage.html?ref_=footer_ya"
+              target="_blank"
+              >Your Account</a
+            >
+            <a
+              href="https://www.amazon.com/gp/css/order-history?ref_=footer_yo"
+              target="_blank"
+              >Your Orders</a
+            >
+            <a
+              href="https://www.amazon.com/gp/help/customer/display.html?nodeId=468520&ref_=footer_shiprates"
+              target="_blank"
+              >Shipping Rates & Policies</a
+            >
+            <a
+              href="https://www.amazon.com/gp/css/returns/homepage.html?ref_=footer_hy_f_4"
+              target="_blank"
+              >Returns & Replacements</a
+            >
+            <a
+              href="https://www.amazon.com/gp/help/customer/display.html?nodeId=508510&ref_=footer_gw_m_b_he"
+              target="_blank"
+              >Help</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <a class="logo" href="https://www.amazon.com/" target="_blank"> </a>
+
+        <select id="language" onchange="updateFooter()">
+          <option value="English" class="fa-solid fa-earth-americas">
+            English
+          </option>
+          <option value="Urdu">اردو</option>
+          <option value="Spanish">Español</option>
+          <option value="French">Français</option>
+        </select>
+
+        <select id="currency" onchange="updateFooter()">
+          <a
+            href="https://www.amazon.com/customer-preferences/edit?ie=UTF8&ref_=footer_cop&preferencesReturnUrl=%2Fref%3Dnav_logoref%3Dnav_logo"
+            target="_blank"
+          >
+            <option value="PKR">PKR - Pakistani Rupee</option></a
+          >
+
+          <option value="USD">USD - US Dollar</option>
+          <option value="GBP">GBP - British Pound</option>
+          <option value="EUR">EUR - Euro</option>
+          <option value="INR">INR - Indian Rupee</option>
+        </select>
+
+        <select id="country" onchange="updateFooter()">
+          <option value="Pakistan">Pakistan</option>
+          <option value="United States">United States</option>
+          <option value="United Kingdom">United Kingdom</option>
+          <option value="India">India</option>
+          <option value="Canada">Canada</option>
+        </select>
+      </div>
+
+      <p class="status" id="status">
+        Language: English | Currency: PKR | Country: Pakistan
+      </p>
+    </footer>
+
+    <script>
+      const cardsWrapper = document.getElementById("cardsWrapper");
+      const prevBtn = document.getElementById("prev");
+      const nextBtn = document.getElementById("next");
+
+      function getScrollAmount() {
+        const card = cardsWrapper.querySelector(".Second-card ");
+        const gap = parseFloat(getComputedStyle(cardsWrapper).gap) || 0;
+
+        return card.offsetWidth + gap;
+      }
+
+      nextBtn.addEventListener("click", function () {
+        cardsWrapper.scrollBy({
+          left: getScrollAmount(),
+          behavior: "smooth",
+        });
+      });
+
+      prevBtn.addEventListener("click", function () {
+        cardsWrapper.scrollBy({
+          left: -getScrollAmount(),
+          behavior: "smooth",
+        });
+      });
+    </script>
+
+    <script>
+      function backToTop() {
+        window.scrollTo({
+          top: 0,
+          behavior: "smooth",
+        });
+      }
+
+      function updateFooter() {
+        const language = document.getElementById("language").value;
+        const currency = document.getElementById("currency").value;
+        const country = document.getElementById("country").value;
+
+        document.getElementById("status").textContent =
+          "Language: " +
+          language +
+          " | Currency: " +
+          currency +
+          " | Country: " +
+          country;
+      }
+    </script>
+  </body>
+</html>

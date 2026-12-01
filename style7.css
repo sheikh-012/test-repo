@@ -1,0 +1,105 @@
+ 
+body{
+    margin: 0%;
+    height:100vh ;
+
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    flex-direction: column;
+
+    background :black;
+    perspective:1000px; 
+}
+.dice{
+    width: 140px;
+    height: 140px;
+    position: relative;
+    margin-top: 300px;
+    transform-style: preserve-3d;
+    transform:rotateX(-25deg) rotateY(35deg);
+    transition:transform 2s ease;  
+}
+.face{
+    position: absolute;
+    width: 140px;
+    height: 140px;
+
+    display: flex;
+    justify-content: center;
+    align-items:center;
+
+    font-size: 60px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+
+    color: white;
+    border: 3px solid rgba(255,255,255,0,25);
+    border-radius: 8px;
+    backface-visibility:hidden;
+}
+ 
+.front{
+    transform:translateZ(70px);
+    background-color: aqua;
+}
+ 
+.back{
+    background-color: rgb(13, 8, 108);
+    transform: rotateY(180deg) translateZ(70px); 
+    
+    
+}
+ 
+.right{
+    background-color: rgb(12, 77, 138);
+    transform: rotateY(90deg) translateZ(70px); 
+    
+    
+}
+ 
+.left{
+    background-color: rgb(102, 13, 13);
+    transform: rotateY(-90deg) translateZ(70px); 
+    
+    
+}
+ 
+.top{
+    background-color: rgb(53, 9, 93);
+    transform: rotateX(90deg) translateZ(70px); 
+    
+    
+}
+ 
+.bottom{
+    background-color: rgb(226, 156, 43);
+    transform: rotateX(-90deg) translateZ(70px); 
+    
+    
+}
+button{
+    position:relative;
+    bottom: 30px;
+    padding: 12px 25px;
+    left: 80px;
+    transform:translateX(-50%); 
+    margin-top: 400px;
+    border: none;
+    border-radius: 8px;
+
+    background:rgb(81, 1, 1);
+    color: #000;
+    transition: all 1s ease-in ;
+
+    font-size: 20px;
+    cursor: pointer;
+}
+button:active{
+    transform:translateX(-50%)scale(.95);
+   }
+button:hover{
+    background-color: rgb(26, 111, 128);
+    color: aliceblue;
+    font-size: 25px;
+}

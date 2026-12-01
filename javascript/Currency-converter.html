@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>World Currency Converter</title>
+<link rel="stylesheet" href="Currency.converterstyle.css">
+ <link rel="icon" type="images/png" href="/javascript/1currency.png" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="/>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌍WORLD CURRENCY</h1>
+
+<p class="subtitle">
+Convert currencies around the world
+</p>
+
+<label for="amount">ENTER AMOUNT</label>
+<input type="number" id="amount" value="1000" min="0" step="any">
+
+<label for="from">FROM CURRENCY</label>
+<select id="from" hidden></select>
+
+<div class="currency-picker" id="fromPicker"></div>
+
+<button class="swap" id="swap" type="button">⇅</button>
+
+<label for="to">TO CURRENCY</label>
+<select id="to" hidden></select>
+<div class="currency-picker" id="toPicker"></div>
+
+<button class="convert" id="convert" type="button">
+CONVERT CURRENCY
+</button>
+
+<div class="result">
+<p>Converted Amount</p>
+<h2 id="output">Loading...</h2>
+<p id="rate">Exchange rate</p>
+</div>
+
+<p id="status">Loading currencies...</p>
+
+<div class="footer">
+World Currency Converter © 2026
+</div>
+
+</div>
+
+<Script src="Currency.converterscript.js"></Script>
+
+</body>
+</html>

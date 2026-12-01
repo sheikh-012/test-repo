@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orbits</title>
+    <link rel="stylesheet" href="2-taskjs.css">
+
+</head>
+<body>
+    
+<div class="main">
+
+<!-- NAVBAR -->
+
+<header class="navbar" id="navbar">
+
+    <div class="logo">Orbits.</div>
+
+    <nav class="nav-menu">
+        <a href="#overview">Overview</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#technology">Technology</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#contact" class="join">Join Beta</a>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="overview">
+
+    <div class="number">001/005</div>
+
+    <h1 class="heading">
+        THE FUTURE OF<br>
+        VISUAL TECHNOLOGY.
+    </h1>
+
+    <div class="dots">● ● ●</div>
+
+    <!-- ORB ANIMATION -->
+
+    <div class="orb-area">
+
+        <div class="orbit"></div>
+        <div class="orbit two"></div>
+        <div class="orbit three"></div>
+
+        <div class="orb"></div>
+
+        <div class="ball b1"></div>
+        <div class="ball b2"></div>
+        <div class="ball b3"></div>
+        <div class="ball b4"></div>
+        <div class="ball b5"></div>
+        <div class="ball b6"></div>
+
+    </div>
+
+    <!-- CONTENT -->
+
+    <div class="content" id="solutions">
+
+        <h3>3D Orbits Systems.</h3>
+
+        <p>
+            Immersive 3D systems that react,
+            evolve, and perform built to merge
+            creativity and computation.
+        </p>
+
+        <a href="#technology" class="explore">
+            Explore Platform →
+        </a>
+
+    </div>
+
+    <!-- SOCIAL -->
+
+    <div class="social">
+        <a href="#contact">INSTAGRAM</a>
+        <a href="#contact">LINKEDIN</a>
+        <a href="#contact">GITHUB</a>
+    </div>
+
+    <a href="#technology" class="discover">
+        ↓ &nbsp; DISCOVER
+    </a>
+
+</section>
+
+</div>
+
+
+<!-- NEXT SECTION -->
+
+<section class="next-section" id="technology">
+    <h1>Explore The Future.</h1>
+</section>
+
+<section class="next-section" id="contact">
+    <h1>Join The Future.</h1>
+</section>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+const navbar = document.getElementById("navbar");
+
+window.addEventListener("scroll", function() {
+
+    if (window.scrollY > 50) {
+
+        navbar.classList.add("scrolled");
+
+    } else {
+
+        navbar.classList.remove("scrolled");
+
+    }
+
+});
+
+</script>
+ 
+</body>
+</html>

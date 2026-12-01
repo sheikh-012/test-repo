@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissor</title>
+     <link rel="icon" type="images/png" href="/javascript/computer.png" />
+     <link rel="stylesheet" href="R-P-Sstyle.css">
+</head>
+
+<body>
+
+<div class="game">
+
+    <h1>ROCK <span class="brown">PAPER</span> SCISSORS</h1>
+    <p class="subtitle">Player vs Computer</p>
+
+    <!-- Score Board -->
+    <div class="score-board">
+
+        <div class="score-box">
+            <h3>YOU</h3>
+            <p id="playerScore">0</p>
+        </div>
+
+        <div class="score-box">
+            <h3>COMPUTER</h3>
+            <p id="computerScore">0</p>
+        </div>
+
+    </div>
+
+    <!-- Battle Area -->
+    <div class="battle">
+
+        <div>
+         
+            <h3>YOU</h3>
+            <img
+                class="player-choice"
+                id="playerChoice"
+                src="/javascript/you.png"
+               />
+        </div>
+
+        <div class="vs">VS</div>
+
+        <div>
+              <h3>COMPUTER</h3>
+           <img
+                class="player-choice"
+                id="computerChoice"
+                src="/javascript/computer.png"
+                />
+        </div>
+
+    </div>
+
+    <h2 id="result">MAKE YOUR MOVE!</h2>
+    <p id="message">Choose Your Weapon</p>
+
+    <!-- Buttons -->
+    <div class="choices">
+
+        <button class="choice" onclick="playGame('Rock')">
+         <span>
+            <img src="/javascript/rock.png">
+        </span>
+            Rock
+        </button>
+
+        <button class="choice" onclick="playGame('Paper')">
+        <span>
+            <img src="/javascript/paper.png" alt="">
+        </span>
+            
+            Paper
+        </button>
+
+        <button class="choice" onclick="playGame('Scissors')">
+            <span>
+                <img src="/javascript/scissor.png">
+            </span>
+            Scissors
+        </button>
+
+    </div>
+
+    <button class="reset" onclick="resetGame()">
+        ↻ RESET GAME
+    </button>
+
+</div>  
+    <script src="R-P-Sscript.js"></script>
+</body>
+</html>  
+ 

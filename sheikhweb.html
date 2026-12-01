@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SHEIKH. | Choose Your Style</title>
+<link rel="stylesheet" href="sheikhweb.css">
+<link rel="icon" type="images/png" href="assets/images/Sheikhicon.png" />
+<link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+<style>
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <a class="logo" href="#home">SHEIKH<span>.</span></a>
+
+  <nav id="navigation">
+    <a href="#home" class="active">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#collections">Collections</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="nav-actions">
+    <button class="icon-btn" id="searchBtn" aria-label="Search">⌕</button>
+    <button class="icon-btn profile" id="profileBtn" aria-label="Profile">♙</button>
+    <button class="icon-btn" id="cartBtn" aria-label="Shopping cart">
+      ♧ <span class="cart-count" id="cartCount">0</span>
+    </button>
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="tagline">STYLE <span>×</span> COMFORT <span>×</span> YOU</div>
+  <div class="hero-model">
+  <img
+    src="assets/images/Sheikhbg.png"
+    alt="SHEIKH streetwear fashion model"
+  >
+</div>
+
+  <div class="orbit"></div>
+
+  <div class="carousel" id="carousel">
+    <article class="product-card" data-name="Hoodie" data-price="45">
+      <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=500&q=85" alt="Green hoodie">
+      <div class="product-info">
+        <div><h3>Hoodie</h3><div class="price">$45.00</div></div>
+        <button class="add-cart" aria-label="Add hoodie to cart">🛒</button>
+      </div>
+    </article>
+
+    <article class="product-card" data-name="T-Shirt" data-price="25">
+      <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=500&q=85" alt="White T-shirt">
+      <div class="product-info">
+        <div><h3>T-Shirt</h3><div class="price">$25.00</div></div>
+        <button class="add-cart" aria-label="Add T-shirt to cart">🛒</button>
+      </div>
+    </article>
+
+    <article class="product-card" data-name="Jeans" data-price="40">
+      <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=500&q=85" alt="Blue jeans">
+      <div class="product-info">
+        <div><h3>Jeans</h3><div class="price">$40.00</div></div>
+        <button class="add-cart" aria-label="Add jeans to cart">🛒</button>
+      </div>
+    </article>
+
+    <article class="product-card" data-name="Bag" data-price="55">
+      <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=500&q=85" alt="Black backpack">
+      <div class="product-info">
+        <div><h3>Bag</h3><div class="price">$55.00</div></div>
+        <button class="add-cart" aria-label="Add bag to cart">🛒</button>
+      </div>
+    </article>
+
+    <article class="product-card" data-name="Sneakers" data-price="60">
+      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=500&q=85" alt="Sneakers">
+      <div class="product-info">
+        <div><h3>Sneakers</h3><div class="price">$60.00</div></div>
+        <button class="add-cart" aria-label="Add sneakers to cart">🛒</button>
+      </div>
+    </article>
+  </div>
+
+  <button class="carousel-arrow prev" id="prevBtn" aria-label="Previous product">‹</button>
+  <button class="carousel-arrow next" id="nextBtn" aria-label="Next product">›</button>
+
+  <div class="hero-content">
+    <h1>Choose your <span>style</span></h1>
+    <p>BECAUSE GOOD VIBES LOOK GOOD ON YOU</p>
+    <a class="primary-btn" href="#shop">Shop Now <span>→</span></a>
+  </div>
+</section>
+
+<section class="collections" id="collections">
+  <div class="section-heading">
+    <h2>SHOP THE COLLECTION</h2>
+    <p>Find your everyday style.</p>
+  </div>
+
+  <div class="collection-grid">
+    <article class="collection-card">
+      <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=400&q=85" alt="Hoodies">
+      <h3>Hoodies</h3>
+      <p>Comfort with attitude</p>
+      <a class="primary-btn" href="#shop">Shop Now →</a>
+    </article>
+
+    <article class="collection-card">
+      <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=400&q=85" alt="T-shirts">
+      <h3>T-Shirts</h3>
+      <p>Everyday essentials</p>
+      <a class="primary-btn" href="#shop">Shop Now →</a>
+    </article>
+
+    <article class="collection-card">
+      <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=400&q=85" alt="Jeans">
+      <h3>Jeans</h3>
+      <p>Made for your moves</p>
+      <a class="primary-btn" href="#shop">Shop Now →</a>
+    </article>
+
+    <article class="collection-card">
+      <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=400&q=85" alt="Bags">
+      <h3>Bags</h3>
+      <p>Carry your world</p>
+      <a class="primary-btn" href="#shop">Shop Now →</a>
+    </article>
+  </div>
+</section>
+
+<section class="shop-section" id="shop">
+  <div class="shop-title">
+    <h2>Latest Collection</h2>
+    <p>Upgrade your wardrobe with SHEIKH.</p>
+  </div>
+
+  <div class="shop-grid" id="shopGrid"></div>
+</section>
+
+<section class="shop-section" id="about" style="text-align:center">
+  <div class="shop-title">
+    <h2>About SHEIKH.</h2>
+    <p>Style that speaks for you. Designed for comfort, made for everyday confidence.</p>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="footer-brand">
+    <a class="logo" href="#home">SHEIKH<span>.</span></a>
+    <p>Style that speaks for you.</p>
+  </div>
+
+  <div class="socials">
+     <a href="#facebook"><i class="fa-brands fa-facebook"></i></a>
+      <a href="#instagram"> <i class="fa-brands fa-instagram"></i></a>
+      <a href="#twitter"><i class="fa-brands fa-twitter"></i></a>
+      <a href="#linkedin"><i class="fa-brands fa-linkedin"></i></a>
+  </div>
+
+  <div>
+    <p>✉ contact@sheikh.com</p>
+    <p class="copyright">© 2026 SHEIKH. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const products = [
+  {
+    name: "Hoodie", price: 45, category: "Hoodies",
+    image: "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=500&q=85"
+  },
+  {
+    name: "T-Shirt", price: 25, category: "T-Shirts",
+    image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=500&q=85"
+  },
+  {
+    name: "Jeans", price: 40, category: "Jeans",
+    image: "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=500&q=85"
+  },
+  {
+    name: "Bag", price: 55, category: "Bags",
+    image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=500&q=85"
+  }
+];
+
+let cart = [];
+let toastTimer;
+
+const toast = document.getElementById("toast");
+
+function showToast(message) {
+  toast.textContent = message;
+  toast.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove("show"), 2200);
+}
+
+function addToCart(name, price) {
+  cart.push({ name, price });
+  document.getElementById("cartCount").textContent = cart.length;
+  showToast(name + " added to your cart!");
+}
+
+document.querySelectorAll(".add-cart").forEach(button => {
+  button.addEventListener("click", () => {
+    const card = button.closest(".product-card");
+    addToCart(card.dataset.name, Number(card.dataset.price));
+  });
+});
+
+/* Build the complete shop grid */
+const shopGrid = document.getElementById("shopGrid");
+
+products.forEach(product => {
+  const card = document.createElement("article");
+  card.className = "shop-product";
+  card.innerHTML = `
+    <img src="${product.image}" alt="${product.name}">
+    <div class="shop-details">
+      <h3>${product.name}</h3>
+      <p>$${product.price.toFixed(2)}</p>
+      <button class="primary-btn">Add to Cart +</button>
+    </div>
+  `;
+
+  card.querySelector("button").addEventListener("click", () => {
+    addToCart(product.name, product.price);
+  });
+
+  shopGrid.appendChild(card);
+});
+
+/* Rotate product cards */
+const carousel = document.getElementById("carousel");
+
+function rotateCards(direction) {
+  const cards = [...carousel.querySelectorAll(".product-card")];
+
+  if (direction === "next") {
+    carousel.appendChild(cards[0]);
+  } else {
+    carousel.insertBefore(cards[cards.length - 1], cards[0]);
+  }
+}
+
+document.getElementById("nextBtn").addEventListener("click", () => {
+  rotateCards("next");
+});
+
+document.getElementById("prevBtn").addEventListener("click", () => {
+  rotateCards("prev");
+});
+
+/* Automatic carousel animation */
+let autoRotate = setInterval(() => rotateCards("next"), 3500);
+
+carousel.addEventListener("mouseenter", () => clearInterval(autoRotate));
+carousel.addEventListener("mouseleave", () => {
+  clearInterval(autoRotate);
+  autoRotate = setInterval(() => rotateCards("next"), 3500);
+});
+
+/* Mobile navigation */
+document.getElementById("menuBtn").addEventListener("click", () => {
+  document.getElementById("navigation").classList.toggle("open");
+});
+
+document.querySelectorAll("nav a").forEach(link => {
+  link.addEventListener("click", () => {
+    document.getElementById("navigation").classList.remove("open");
+    document.querySelectorAll("nav a").forEach(a => a.classList.remove("active"));
+    link.classList.add("active");
+  });
+});
+
+/* Search products */
+document.getElementById("searchBtn").addEventListener("click", () => {
+  const query = prompt("Search SHEIKH products:");
+  if (query === null || !query.trim()) return;
+
+  const matches = products.filter(product =>
+    product.name.toLowerCase().includes(query.trim().toLowerCase())
+  );
+
+  if (matches.length) {
+    shopGrid.innerHTML = "";
+    matches.forEach(product => {
+      const card = document.createElement("article");
+      card.className = "shop-product";
+      card.innerHTML = `
+        <img src="${product.image}" alt="${product.name}">
+        <div class="shop-details">
+          <h3>${product.name}</h3>
+          <p>$${product.price.toFixed(2)}</p>
+          <button class="primary-btn">Add to Cart +</button>
+        </div>
+      `;
+      card.querySelector("button").addEventListener("click", () => {
+        addToCart(product.name, product.price);
+      });
+      shopGrid.appendChild(card);
+    });
+    document.getElementById("shop").scrollIntoView();
+  } else {
+    showToast("No matching products found.");
+  }
+});
+
+/* Shopping cart summary */
+document.getElementById("cartBtn").addEventListener("click", () => {
+  if (cart.length === 0) {
+    showToast("Your cart is empty.");
+    return;
+  }
+
+  const total = cart.reduce((sum, item) => sum + item.price, 0);
+  const summary = cart.map(item =>
+    item.name + " - $" + item.price.toFixed(2)
+  ).join("\n");
+
+  alert("YOUR SHEIKH CART\n\n" + summary +
+    "\n\nTotal items: " + cart.length +
+    "\nTotal: $" + total.toFixed(2) +
+    "\n\nCheckout integration can be added next.");
+});
+
+document.getElementById("profileBtn").addEventListener("click", () => {
+  showToast("Customer account feature coming soon.");
+});
+</script>
+</body>
+</html>
